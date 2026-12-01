@@ -136,9 +136,16 @@ export default function Projects() {
                   )}
                 </div>
                 <CardContent className="p-6 flex-1 flex flex-col">
-                  <h3 className="text-2xl font-bold text-slate-800 mb-3">
-                    {project.title}
-                  </h3>
+                  <div className="flex items-start justify-between gap-2 mb-3">
+                    <h3 className="text-2xl font-bold text-slate-800">
+                      {project.title}
+                    </h3>
+                    {project.status === 'in_development' && (
+                      <Badge variant="secondary" className="bg-blue-100 text-blue-800 text-xs whitespace-nowrap">
+                        In Development
+                      </Badge>
+                    )}
+                  </div>
                   <p className="text-base text-slate-600 mb-4 leading-relaxed line-clamp-3 flex-1">
                     {project.description}
                   </p>
@@ -160,47 +167,44 @@ export default function Projects() {
                       )}
                     </div>
                   )}
-                  <div className="flex gap-3">
-                    {project.githubUrl && (
-                      <Button
-                        variant="outline"
-                        size="sm"
-                        className="flex-1"
-                        asChild
-                      >
-                        <a
-                          href={project.githubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
+                  {(project.githubUrl || project.demoUrl) && (
+                    <div className="flex gap-3">
+                      {project.githubUrl && (
+                        <Button
+                          variant="outline"
+                          size="sm"
+                          className="flex-1"
+                          asChild
                         >
-                          <Github className="mr-2 h-4 w-4" />
-                          GitHub
-                        </a>
-                      </Button>
-                    )}
-                    {project.demoUrl && (
-                      <Button
-                        variant="default"
-                        size="sm"
-                        className="flex-1"
-                        asChild
-                      >
-                        <a
-                          href={project.demoUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
+                          <a
+                            href={project.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <Github className="mr-2 h-4 w-4" />
+                            GitHub
+                          </a>
+                        </Button>
+                      )}
+                      {project.demoUrl && (
+                        <Button
+                          variant="default"
+                          size="sm"
+                          className="flex-1"
+                          asChild
                         >
-                          <ExternalLink className="mr-2 h-4 w-4" />
-                          Live Demo
-                        </a>
-                      </Button>
-                    )}
-                    {!project.githubUrl && !project.demoUrl && (
-                      <div className="flex-1 text-center text-sm text-slate-500 py-2">
-                        In Development
-                      </div>
-                    )}
-                  </div>
+                          <a
+                            href={project.demoUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <ExternalLink className="mr-2 h-4 w-4" />
+                            Live Demo
+                          </a>
+                        </Button>
+                      )}
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             );

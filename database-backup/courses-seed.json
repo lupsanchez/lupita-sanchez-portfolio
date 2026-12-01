@@ -188,7 +188,7 @@
     "title": "CST 383: Introduction to Data Science",
     "credits": 4,
     "term": "Spring 2025 - Term A",
-    "description": "Introduction to data science with focus on data analysis, visualization, and machine learning. Students learn to collect, clean, analyze and interpret large datasets using Python and popular data science libraries. Topics include statistical analysis, predictive modeling, data visualization techniques, and communicating data-driven insights for decision-making.",
+    "description": "In data science, data analysis and machine learning techniques are applied to visualize data, understand trends, and make predictions. In this course students will learn how to obtain data, preprocess it, apply machine learning methods, and visualize the results. A student who completes the course will have enough theoretical knowledge, and enough skill with modern statistical programming languages and their libraries, to define and perform complete data science projects.",
     "status": "completed",
     "learning_outcomes": [
       "Perform statistical analysis on large datasets",
@@ -210,7 +210,7 @@
     "title": "CST 336: Internet Programming",
     "credits": 4,
     "term": "Summer 2024 - Term B",
-    "description": "Provides students with dynamic web application development knowledge and skills based on the client-server model. Coverage includes server-side programming, database connectivity, state management, security, and client-side technologies. Students develop interactive database-driven websites using modern web technologies and frameworks.",
+    "description": "Provides students with dynamic web application development skills, focusing on the integration of server-side programming, database connectivity, and client-side scripting. Coverage includes the Internet architecture, responsive design, RESTful web services, and Web APIs.",
     "status": "completed",
     "learning_outcomes": [
       "Develop full-stack web applications",
@@ -272,7 +272,7 @@
     "title": "CST 328: Digital Art and Design",
     "credits": 3,
     "term": "Fall 2024 - Term B",
-    "description": "Explores the design and production of digital artwork, multimedia projects, and interactive media. Students learn fundamental design principles, typography, color theory, and composition while working with professional design software. Emphasis on creating accessible, user-centered digital experiences through iterative prototyping and design thinking methodologies.",
+    "description": "A survey course that combines the study of technology, design and aesthetic principles as they apply to twenty-first century visual media. Students learn how fundamental concepts of art and design apply to a broad range of commercial, expressive and entertainment forms. Students also study the democratization of the creative process through digital media, using current technology to produce sophisticated and expressive examples of personal digital creativity.",
     "status": "completed",
     "learning_outcomes": [
       "Create digital art and multimedia projects",

@@ -1,4 +1,4 @@
-import { ArrowRight, Github, Linkedin, FileText } from "lucide-react";
+import { ArrowRight, Github, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import profileImage from "@assets/profile.jpg";
 
@@ -42,8 +42,11 @@ export default function Hero({ onTabChange }: HeroProps) {
             Software Engineer & Data
           </p>
           
+          <p className="text-lg sm:text-xl text-blue-200 mb-2 max-w-2xl mx-auto">
+            <span className="inline-block">Building practical solutions with 5+ years of IT experience</span>
+          </p>
           <p className="text-lg sm:text-xl text-blue-200 mb-10 max-w-2xl mx-auto">
-            Building practical solutions with 5+ years of IT experience | B.S. Computer Science, Magna Cum Laude
+            <span className="inline-block">B.S. Computer Science, Magna Cum Laude</span>
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -77,16 +80,19 @@ export default function Hero({ onTabChange }: HeroProps) {
                 LinkedIn
               </a>
             </Button>
+            {/* TODO: Add Resume button once public resume file is available
             <Button
+              asChild
               variant="outline"
-              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-700 font-semibold opacity-50 cursor-not-allowed"
+              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-700 font-semibold"
               size="lg"
-              disabled
-              title="Resume coming soon"
             >
-              <FileText className="mr-2 h-5 w-5" />
-              Resume (TODO)
+              <a href="/path/to/resume.pdf" target="_blank" rel="noopener noreferrer">
+                <FileText className="mr-2 h-5 w-5" />
+                Resume
+              </a>
             </Button>
+            */}
           </div>
         </div>
       </div>
