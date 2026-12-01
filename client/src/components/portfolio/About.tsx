@@ -5,42 +5,42 @@ import profileImage from "@assets/profile.jpg";
 
 export default function About() {
   const programmingLanguages = [
-    { name: "TypeScript", color: "bg-blue-100 text-blue-800" },
-    { name: "JavaScript", color: "bg-yellow-100 text-yellow-800" },
-    { name: "Python", color: "bg-sky-100 text-sky-800" },
-    { name: "SQL", color: "bg-purple-100 text-purple-800" },
+    { name: "TypeScript", color: "bg-slate-100 text-slate-700" },
+    { name: "JavaScript", color: "bg-slate-100 text-slate-700" },
+    { name: "Python", color: "bg-slate-100 text-slate-700" },
+    { name: "SQL", color: "bg-slate-100 text-slate-700" },
   ];
 
   const webTechnologies = [
-    { name: "React", color: "bg-cyan-100 text-cyan-800" },
-    { name: "Node.js", color: "bg-green-100 text-green-800" },
-    { name: "Express", color: "bg-gray-100 text-gray-800" },
-    { name: "Supabase", color: "bg-emerald-100 text-emerald-800" },
-    { name: "PostgreSQL", color: "bg-blue-100 text-blue-800" },
+    { name: "React", color: "bg-slate-100 text-slate-700" },
+    { name: "Node.js", color: "bg-slate-100 text-slate-700" },
+    { name: "Express", color: "bg-slate-100 text-slate-700" },
+    { name: "Supabase", color: "bg-slate-100 text-slate-700" },
+    { name: "PostgreSQL", color: "bg-slate-100 text-slate-700" },
   ];
 
   const tools = [
-    { name: "Git", color: "bg-gray-100 text-gray-800" },
-    { name: "Pandas", color: "bg-blue-100 text-blue-800" },
-    { name: "Figma", color: "bg-purple-100 text-purple-800" },
+    { name: "Git", color: "bg-slate-100 text-slate-700" },
+    { name: "Pandas", color: "bg-slate-100 text-slate-700" },
+    { name: "Figma", color: "bg-slate-100 text-slate-700" },
   ];
 
   const databases = [
-    { name: "PostgreSQL", color: "bg-blue-100 text-blue-800" },
-    { name: "MySQL", color: "bg-purple-100 text-purple-800" },
+    { name: "PostgreSQL", color: "bg-slate-100 text-slate-700" },
+    { name: "MySQL", color: "bg-slate-100 text-slate-700" },
   ];
 
   const devEnvironments = [
-    { name: "VS Code", color: "bg-blue-100 text-blue-800" },
-    { name: "IntelliJ IDEA", color: "bg-indigo-100 text-indigo-800" },
+    { name: "VS Code", color: "bg-slate-100 text-slate-700" },
+    { name: "IntelliJ IDEA", color: "bg-slate-100 text-slate-700" },
   ];
 
 
   return (
-    <section id="about" className="py-20 bg-slate-50">
+    <section id="about" className="py-20 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-8">
+        <div className="mb-12">
+          <h2 className="text-3xl font-bold text-slate-900 mb-3 tracking-tight">
             About Me
           </h2>
 
@@ -59,7 +59,7 @@ export default function About() {
           </div>
 
           <div className="max-w-3xl mx-auto mb-8">
-            <Card className="shadow-lg border border-slate-200 bg-gradient-to-r from-blue-50 to-purple-50">
+            <Card className="border border-slate-200 bg-slate-50">
               <CardContent className="p-8">
                 <p className="text-lg text-slate-700 leading-relaxed">
                   I'm a software engineer and recent Computer Science graduate (B.S., Magna Cum Laude, CSU Monterey Bay, Aug 2025, 3.93 GPA) 

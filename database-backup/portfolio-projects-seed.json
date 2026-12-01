@@ -1,8 +1,8 @@
 [
   {
     "title": "TACMO Report Card Generator",
-    "description": "Replaced a messy Google Sheets/Apps Script workflow that generated one tab per page per student. With 600 students, the old system created huge, inconsistent workbooks. This proper application streamlines report card generation, making the process more efficient and maintainable for educators.",
-    "technologies": ["React", "TypeScript", "Node.js", "Google Sheets API"],
+    "description": "An automated report card generation system built with Google Apps Script and Google Sheets that processes data for approximately 600 students. The system streamlines the report card workflow for educators, eliminating manual data entry and ensuring consistency. A web application version is currently in development to provide enhanced features and a modern interface.",
+    "technologies": ["Google Apps Script", "JavaScript", "Google Sheets"],
     "githubUrl": null,
     "demoUrl": null,
     "imageUrl": null,
