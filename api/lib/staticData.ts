@@ -196,7 +196,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 1,
     title: "TACMO Report Card Generator",
-    description: "An automated report card generation system built with Google Apps Script and Google Sheets that processes data for approximately 600 students. The system streamlines the report card workflow for educators, eliminating manual data entry and ensuring consistency. A web application version is currently in development to provide enhanced features and a modern interface.",
+    description: "An automated report card generation system built with Google Apps Script and Google Sheets that processes data for approximately 600 students. The system streamlines the report card workflow for educators, eliminating manual data entry and ensuring consistency. This project has evolved into Student Report Cards, a full-featured web application.",
     technologies: ["Google Apps Script", "JavaScript", "Google Sheets"],
     githubUrl: null,
     demoUrl: null,
@@ -206,6 +206,20 @@ export const staticPortfolioProjects: PortfolioProject[] = [
     status: "completed",
     createdAt: new Date("2024-01-01"),
     updatedAt: new Date("2024-01-01")
+  },
+  {
+    id: 5,
+    title: "Student Report Cards",
+    description: "A comprehensive district student information system built with Next.js and Supabase. Features role-based access for system admins, site admins, and teachers. Supports gradebook management, bilingual report card generation (English/Spanish), CSV imports for students and staff, attendance tracking, and customizable grade scales. Includes both PDF and PowerSchool-style HTML report card templates.",
+    technologies: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    githubUrl: "https://github.com/lupsanchez/student-grade-tracker",
+    demoUrl: "https://studentreportcards.com",
+    imageUrl: "/project-images/student-report-cards.svg",
+    featured: true,
+    category: "Full-Stack",
+    status: "in_development",
+    createdAt: new Date("2024-12-01"),
+    updatedAt: new Date("2024-12-01")
   },
   {
     id: 2,
