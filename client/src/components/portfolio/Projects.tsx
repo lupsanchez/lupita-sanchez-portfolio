@@ -159,12 +159,11 @@ export default function Projects() {
                         )}
                       </div>
                     )}
-                    <div className="flex gap-2" style={{ minHeight: '32px' }}>
+                    <div className="flex gap-2" style={{ minHeight: '40px' }}>
                       {project.githubUrl && (
                         <Button
                           variant="outline"
-                          size="sm"
-                          className="flex-1 text-sm border-slate-300 text-slate-700 hover:bg-slate-50"
+                          className="flex-1"
                           asChild
                         >
                           <a
@@ -172,15 +171,14 @@ export default function Projects() {
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            <Github className="mr-1.5 h-4 w-4" />
+                            <Github className="h-4 w-4" />
                             GitHub
                           </a>
                         </Button>
                       )}
                       {project.demoUrl && (
                         <Button
-                          size="sm"
-                          className="flex-1 text-sm bg-slate-900 hover:bg-slate-800 text-white"
+                          className="flex-1"
                           asChild
                         >
                           <a
@@ -188,7 +186,7 @@ export default function Projects() {
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            <ExternalLink className="mr-1.5 h-4 w-4" />
+                            <ExternalLink className="h-4 w-4" />
                             Live Demo
                           </a>
                         </Button>

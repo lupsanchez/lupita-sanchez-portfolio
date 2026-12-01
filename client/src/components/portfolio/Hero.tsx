@@ -51,31 +51,28 @@ export default function Hero({ onTabChange }: HeroProps) {
           <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
             <Button
               onClick={handleViewWork}
-              className="bg-slate-900 text-white hover:bg-slate-800 font-medium"
               size="lg"
             >
               View Projects
-              <ArrowRight className="ml-2 h-4 w-4" />
+              <ArrowRight className="h-4 w-4" />
             </Button>
             <Button
               asChild
               variant="outline"
-              className="border-slate-300 text-slate-700 hover:bg-slate-50 font-medium"
               size="lg"
             >
               <a href="https://github.com/lupsanchez" target="_blank" rel="noopener noreferrer">
-                <Github className="mr-2 h-4 w-4" />
+                <Github className="h-4 w-4" />
                 GitHub
               </a>
             </Button>
             <Button
               asChild
               variant="outline"
-              className="border-slate-300 text-slate-700 hover:bg-slate-50 font-medium"
               size="lg"
             >
               <a href="https://www.linkedin.com/in/lupita-sanchez-590a7256" target="_blank" rel="noopener noreferrer">
-                <Linkedin className="mr-2 h-4 w-4" />
+                <Linkedin className="h-4 w-4" />
                 LinkedIn
               </a>
             </Button>

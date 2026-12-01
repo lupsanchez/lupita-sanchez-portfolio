@@ -99,42 +99,49 @@ export default function Courses() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {sortedCourses.map((course) => (
-          <Card key={course.id} className="border border-slate-200 hover:border-slate-300 transition-all duration-200">
-            <CardContent className="p-6">
-              <div className="flex justify-between items-start mb-3">
-                <div className="flex items-center gap-2">
-                  <BookOpen className="h-4 w-4 text-slate-500" />
-                  <span className="text-xs font-medium text-slate-600">
-                    {course.credits} {course.credits === 1 ? 'credit' : 'credits'}
-                  </span>
+        {sortedCourses.map((course, index) => {
+          const accentColors = ['#64748B', '#5F8A6E', '#6B7FA8', '#A88B5F', '#A86B85'];
+          const accentColor = accentColors[index % accentColors.length];
+          return (
+            <Card key={course.id} className="border border-slate-200 hover:border-slate-300 overflow-hidden transition-all duration-200 flex flex-col">
+              <div className="h-[3px]" style={{ backgroundColor: accentColor }} />
+              <CardContent className="p-6 flex flex-col flex-1">
+                <div className="flex items-start justify-between gap-2 mb-2">
+                  <h3 className="text-xl font-semibold text-slate-900">
+                    {course.title}
+                  </h3>
+                  <Badge className={getStatusColor(course.status)} variant="secondary">
+                    {getStatusText(course.status)}
+                  </Badge>
                 </div>
-                <Badge className={getStatusColor(course.status)} variant="secondary">
-                  {getStatusText(course.status)}
-                </Badge>
-              </div>
 
-              <h3 className="text-base font-semibold mb-2 text-slate-900">
-                {course.title}
-              </h3>
-              
-              <p className="text-xs text-slate-500 mb-3">
-                {course.term}
-              </p>
+                <div className="flex items-center gap-2 text-xs text-slate-500 mb-3">
+                  <BookOpen className="h-4 w-4" />
+                  <span>{course.credits} {course.credits === 1 ? 'credit' : 'credits'}</span>
+                  <span>•</span>
+                  <span>{course.term}</span>
+                </div>
 
-              <p className="text-sm text-slate-600 mb-4 line-clamp-3 leading-relaxed">
-                {course.description}
-              </p>
+                <div className="mb-4 overflow-hidden" style={{ maxHeight: 'calc(1.5rem * 3)' }}>
+                  <p className="text-sm text-slate-600 leading-relaxed" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+                    {course.description}
+                  </p>
+                </div>
 
-              <Link href={`/courses/${course.id}`}>
-                <Button variant="outline" size="sm" className="w-full text-sm border-slate-300 text-slate-700 hover:bg-slate-50">
-                  View Details
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
-              </Link>
-            </CardContent>
-          </Card>
-        ))}
+                <div className="mt-auto">
+                  <div style={{ minHeight: '32px' }}>
+                    <Link href={`/courses/${course.id}`}>
+                      <Button variant="outline" className="w-full">
+                        View Details
+                        <ArrowRight className="h-4 w-4" />
+                      </Button>
+                    </Link>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          );
+        })}
       </div>
     </div>
   );
