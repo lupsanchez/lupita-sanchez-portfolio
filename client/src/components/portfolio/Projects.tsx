@@ -117,22 +117,14 @@ export default function Projects() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project) => {
+            const accentColor = (project as any).accentColor || '#64748B';
             return (
               <Card
                 key={project.id}
                 className="border border-slate-200 hover:border-slate-300 overflow-hidden transition-all duration-200 group flex flex-col"
               >
-                {project.imageUrl && (
-                  <div className="h-48 overflow-hidden bg-slate-50">
-                    <img
-                      src={project.imageUrl}
-                      alt={project.title}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                )}
-                {!project.imageUrl && <div className="h-1 bg-slate-900" />}
-                <CardContent className="p-6 flex flex-col h-full">
+                <div className="h-[3px]" style={{ backgroundColor: accentColor }} />
+                <CardContent className="p-6 flex flex-col flex-1">
                   <div className="flex items-start justify-between gap-2 mb-2">
                     <h3 className="text-xl font-semibold text-slate-900">
                       {project.title}
@@ -150,7 +142,7 @@ export default function Projects() {
                   </div>
                   <div className="mt-auto">
                     {project.technologies && project.technologies.length > 0 && (
-                      <div className="flex flex-wrap gap-1.5 mb-4">
+                      <div className="flex flex-wrap gap-1.5 mb-3" style={{ minHeight: '32px' }}>
                         {project.technologies.slice(0, 5).map((tech) => (
                           <Badge
                             key={tech}
@@ -167,43 +159,46 @@ export default function Projects() {
                         )}
                       </div>
                     )}
-                    {(project.githubUrl || project.demoUrl) && (
-                      <div className="flex gap-2">
-                        {project.githubUrl && (
-                          <Button
-                            variant="outline"
-                            size="sm"
-                            className="flex-1 text-sm border-slate-300 text-slate-700 hover:bg-slate-50"
-                            asChild
+                    <div className="flex gap-2" style={{ minHeight: '32px' }}>
+                      {project.githubUrl && (
+                        <Button
+                          variant="outline"
+                          size="sm"
+                          className="flex-1 text-sm border-slate-300 text-slate-700 hover:bg-slate-50"
+                          asChild
+                        >
+                          <a
+                            href={project.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
                           >
-                            <a
-                              href={project.githubUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                            >
-                              <Github className="mr-1.5 h-4 w-4" />
-                              GitHub
-                            </a>
-                          </Button>
-                        )}
-                        {project.demoUrl && (
-                          <Button
-                            size="sm"
-                            className="flex-1 text-sm bg-slate-900 hover:bg-slate-800 text-white"
-                            asChild
+                            <Github className="mr-1.5 h-4 w-4" />
+                            GitHub
+                          </a>
+                        </Button>
+                      )}
+                      {project.demoUrl && (
+                        <Button
+                          size="sm"
+                          className="flex-1 text-sm bg-slate-900 hover:bg-slate-800 text-white"
+                          asChild
+                        >
+                          <a
+                            href={project.demoUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
                           >
-                            <a
-                              href={project.demoUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                            >
-                              <ExternalLink className="mr-1.5 h-4 w-4" />
-                              Live Demo
-                            </a>
-                          </Button>
-                        )}
-                      </div>
-                    )}
+                            <ExternalLink className="mr-1.5 h-4 w-4" />
+                            Live Demo
+                          </a>
+                        </Button>
+                      )}
+                      {!project.githubUrl && !project.demoUrl && (
+                        <div className="flex-1 text-xs text-slate-400 flex items-center justify-center">
+                          Private repository
+                        </div>
+                      )}
+                    </div>
                   </div>
                 </CardContent>
               </Card>

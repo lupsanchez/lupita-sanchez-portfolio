@@ -196,6 +196,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 1,
     title: "TACMO Report Card Generator",
+    accentColor: "#64748B",
     summary: "Google Apps Script system that generates bilingual (English/Spanish) standards-based report cards for approximately 600 students at The Academies Charter Management Organization (TACMO). Successor: Student Report Cards web app.",
     description: "A Google Apps Script automation system built for The Academies Charter Management Organization (TACMO) that generates standards-based report cards for approximately 600 students across multiple school sites using a 1-4 proficiency scale plus E/S/P/N marks across attendance, honor code traits, ELA reading targets, math, science, history, Spanish, and electives. The system creates structured teacher gradebooks tracking trimester data with data validation, ILP goals, and comments, then automatically generates matching English and Spanish PDF report cards via custom menu options into organized class folders. This project has evolved into Student Report Cards, a full-featured web application.",
     technologies: ["Google Apps Script", "JavaScript", "Google Sheets", "Google Drive API"],
@@ -211,6 +212,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 5,
     title: "Student Report Cards",
+    accentColor: "#5F8A6E",
     summary: "Comprehensive district student information system with role-based access, gradebook management, bilingual report card generation, CSV imports, attendance tracking, and customizable grade scales.",
     description: "A comprehensive district student information system built with Next.js and Supabase. Features role-based access for system admins, site admins, and teachers. Supports gradebook management, bilingual report card generation (English/Spanish), CSV imports for students and staff, attendance tracking, and customizable grade scales. Includes both PDF and PowerSchool-style HTML report card templates.",
     technologies: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
@@ -226,6 +228,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 2,
     title: "SigArt",
+    accentColor: "#6B7FA8",
     summary: "Community-driven web application for Final Fantasy XIV art events with event creation, RSVP management, artwork sharing, user authentication, and cloud image storage.",
     description: "Built a community-driven web application for Final Fantasy XIV art events (\"art parties\"). Designed and implemented a relational database using Supabase (Postgres) with normalized schema and foreign key constraints. Developed event creation, RSVP management, and artwork sharing with data validation, user authentication (Google OAuth, email sign-in), and dynamic updates via a React + Express frontend/backend stack. Integrated Cloudflare R2 for image storage and deployed with Netlify and Render.",
     technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase", "PostgreSQL", "Google OAuth", "Cloudflare R2"],
@@ -241,6 +244,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 3,
     title: "FrugalFindr",
+    accentColor: "#A88B5F",
     summary: "Application to help users find and track the best deals and prices. Currently in active development.",
     description: "An application to help users find and track the best deals and prices. Currently in active development.",
     technologies: ["React", "TypeScript", "Supabase", "PostgreSQL"],
@@ -256,6 +260,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 4,
     title: "Invoice & Tax Tracker",
+    accentColor: "#A86B85",
     summary: "Business management tool for invoice generation and tax tracking. Improves workflow efficiency and financial record-keeping.",
     description: "A business management tool built for my dad's business to streamline invoice generation and tax tracking. Improves workflow efficiency and financial record-keeping.",
     technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
