@@ -1,0 +1,46 @@
+[
+  {
+    "title": "TACMO Report Card Generator",
+    "description": "Replaced a messy Google Sheets/Apps Script workflow that generated one tab per page per student. With 600 students, the old system created huge, inconsistent workbooks. This proper application streamlines report card generation, making the process more efficient and maintainable for educators.",
+    "technologies": ["React", "TypeScript", "Node.js", "Google Sheets API"],
+    "githubUrl": null,
+    "demoUrl": null,
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "completed"
+  },
+  {
+    "title": "SigArt",
+    "description": "Capstone project demonstrating full-stack development skills with modern web technologies. Built to showcase practical application of computer science principles in a real-world project.",
+    "technologies": ["React", "Node.js", "PostgreSQL"],
+    "githubUrl": null,
+    "demoUrl": "http://capstone.arthurvoskanyan.com",
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "completed"
+  },
+  {
+    "title": "FrugalFindr",
+    "description": "An application to help users find and track the best deals and prices. Currently in active development.",
+    "technologies": ["React", "TypeScript", "Supabase", "PostgreSQL"],
+    "githubUrl": "https://github.com/lupsanchez/FrugalFindr",
+    "demoUrl": null,
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "in_development"
+  },
+  {
+    "title": "Invoice & Tax Tracker",
+    "description": "A business management tool built for my dad's business to streamline invoice generation and tax tracking. Improves workflow efficiency and financial record-keeping.",
+    "technologies": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
+    "githubUrl": null,
+    "demoUrl": null,
+    "imageUrl": null,
+    "featured": false,
+    "category": "Full-Stack",
+    "status": "in_development"
+  }
+]

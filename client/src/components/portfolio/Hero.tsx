@@ -38,7 +38,7 @@ export default function Hero({ onTabChange }: HeroProps) {
           </h1>
           
           <p className="text-xl sm:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
-            Computer Science Student & Software Developer
+            Software Engineer & Data | B.S. Computer Science, Magna Cum Laude
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
