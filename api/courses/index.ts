@@ -1,14 +1,21 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { storage } from '../lib/storage';
+import { staticCourses } from '../../shared/staticData';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method === 'GET') {
     try {
-      const courses = await storage.getAllCourses();
-      return res.status(200).json(courses);
+      // Try database first
+      if (process.env.DATABASE_URL) {
+        const courses = await storage.getAllCourses();
+        return res.status(200).json(courses);
+      }
+      // Fallback to static data
+      return res.status(200).json(staticCourses);
     } catch (error) {
-      console.error(`Error fetching courses: ${error}`);
-      return res.status(500).json({ error: "Failed to fetch courses" });
+      console.error(`Error fetching courses, using static data: ${error}`);
+      // On error, return static data instead of 500
+      return res.status(200).json(staticCourses);
     }
   }
 
