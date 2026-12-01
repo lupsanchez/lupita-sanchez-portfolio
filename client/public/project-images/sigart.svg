@@ -1,5 +1,5 @@
 <svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="500" fill="#fafafa"/>
-  <text x="400" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="600" fill="#0f172a" text-anchor="middle" letter-spacing="-0.02em">SigArt</text>
-  <text x="400" y="260" font-family="ui-monospace, monospace" font-size="13" fill="#64748b" text-anchor="middle">React · TypeScript · Supabase · PostgreSQL</text>
+  <rect width="800" height="500" fill="#f7f8fa"/>
+  <text x="400" y="220" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="600" fill="#2d3a47" text-anchor="middle" letter-spacing="-0.02em">SigArt</text>
+  <text x="400" y="280" font-family="ui-monospace, monospace" font-size="24" fill="#475569" text-anchor="middle">React · TypeScript · Supabase · PostgreSQL</text>
 </svg>

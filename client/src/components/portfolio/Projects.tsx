@@ -146,8 +146,8 @@ export default function Projects() {
                       </Badge>
                     )}
                   </div>
-                  <p className="text-sm text-slate-600 mb-4 leading-relaxed line-clamp-3 flex-1">
-                    {project.description}
+                  <p className="text-sm text-slate-600 mb-4 leading-relaxed flex-1 overflow-hidden" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical' }}>
+                    {project.summary || project.description}
                   </p>
                   {project.technologies && project.technologies.length > 0 && (
                     <div className="flex flex-wrap gap-1.5 mb-4">

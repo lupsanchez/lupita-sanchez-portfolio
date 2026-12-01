@@ -38,6 +38,7 @@ export const projects = pgTable("projects", {
 export const portfolioProjects = pgTable("portfolio_projects", {
   id: serial("id").primaryKey(),
   title: text("title").notNull(),
+  summary: text("summary"),
   description: text("description").notNull(),
   technologies: text("technologies").array(),
   githubUrl: text("github_url"),
