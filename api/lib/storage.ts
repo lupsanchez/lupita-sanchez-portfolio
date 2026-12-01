@@ -1,4 +1,4 @@
-import { users, courses, projects, portfolioProjects, type User, type InsertUser, type Course, type InsertCourse, type Project, type InsertProject, type PortfolioProject, type InsertPortfolioProject } from "../../shared/schema";
+import { users, courses, projects, portfolioProjects, type User, type InsertUser, type Course, type InsertCourse, type Project, type InsertProject, type PortfolioProject, type InsertPortfolioProject } from "./schema";
 import { db } from "./db";
 import { eq, desc } from "drizzle-orm";
 

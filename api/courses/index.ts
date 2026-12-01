@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { storage } from '../lib/storage';
-import { staticCourses } from '../../shared/staticData';
+import { staticCourses } from '../lib/staticData';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method === 'GET') {

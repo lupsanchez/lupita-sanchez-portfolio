@@ -1,7 +1,0 @@
-{
-  "projectId": "test-project",
-  "orgId": "test-org",
-  "settings": {
-    "framework": "vite"
-  }
-}
