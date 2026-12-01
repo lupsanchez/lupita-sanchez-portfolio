@@ -214,7 +214,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
     technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase", "PostgreSQL", "Google OAuth", "Cloudflare R2"],
     githubUrl: "https://github.com/orgs/Capstone-SigArt/repositories",
     demoUrl: "https://gleaming-sundae-7ffc62.netlify.app/",
-    imageUrl: "/project-images/sigart.webp",
+    imageUrl: "/project-images/sigart.svg",
     featured: true,
     category: "Full-Stack",
     status: "completed",

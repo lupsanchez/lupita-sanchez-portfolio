@@ -18,7 +18,6 @@
   <circle cx="240" cy="150" r="8" fill="#10b981"/>
   <circle cx="220" cy="170" r="8" fill="#10b981"/>
   
-  <!-- Title -->
-  <text x="200" y="250" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">TACMO Report Card</text>
-  <text x="200" y="275" font-family="Arial, sans-serif" font-size="14" fill="rgba(255,255,255,0.9)" text-anchor="middle">Streamlined Student Reporting</text>
+  <!-- Tagline -->
+  <text x="200" y="260" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="white" text-anchor="middle">Streamlined Student Reporting</text>
 </svg>

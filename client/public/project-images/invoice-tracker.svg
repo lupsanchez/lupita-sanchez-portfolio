@@ -24,7 +24,6 @@
   <line x1="150" y1="200" x2="250" y2="200" stroke="#7c3aed" stroke-width="2"/>
   <rect x="150" y="205" width="80" height="12" rx="2" fill="#a855f7"/>
   
-  <!-- Title -->
-  <text x="200" y="250" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white" text-anchor="middle">Invoice &amp; Tax Tracker</text>
-  <text x="200" y="275" font-family="Arial, sans-serif" font-size="14" fill="rgba(255,255,255,0.9)" text-anchor="middle">Business Management Simplified</text>
+  <!-- Tagline -->
+  <text x="200" y="260" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="white" text-anchor="middle">Business Management Simplified</text>
 </svg>
