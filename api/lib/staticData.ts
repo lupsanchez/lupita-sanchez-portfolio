@@ -196,8 +196,8 @@ export const staticPortfolioProjects: PortfolioProject[] = [
   {
     id: 1,
     title: "TACMO Report Card Generator",
-    description: "An automated report card generation system built with Google Apps Script and Google Sheets that processes data for approximately 600 students. The system streamlines the report card workflow for educators, eliminating manual data entry and ensuring consistency. This project has evolved into Student Report Cards, a full-featured web application.",
-    technologies: ["Google Apps Script", "JavaScript", "Google Sheets"],
+    description: "A Google Apps Script automation system that generates individualized teacher gradebooks and report cards across multiple school sites serving approximately 600 students. Administrators configure site templates with teacher assignments and grade-level templates, then run custom scripts that create organized folder structures, generate gradebooks from templates, share access with teachers, and automatically produce PDF report cards from gradebook data. This project has evolved into Student Report Cards, a full-featured web application.",
+    technologies: ["Google Apps Script", "JavaScript", "Google Sheets", "Google Drive API"],
     githubUrl: null,
     demoUrl: null,
     imageUrl: "/project-images/tacmo.svg",
