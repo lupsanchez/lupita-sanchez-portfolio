@@ -1,6 +1,0 @@
-<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="500" fill="#E8EEF4"/>
-  <text x="400" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="600" fill="#1e293b" text-anchor="middle" letter-spacing="-0.02em">TACMO Report Card</text>
-  <text x="400" y="260" font-family="ui-monospace, monospace" font-size="20" fill="#334155" text-anchor="middle">Google Apps Script · JavaScript</text>
-  <text x="400" y="290" font-family="ui-monospace, monospace" font-size="20" fill="#334155" text-anchor="middle">Google Sheets · Drive API</text>
-</svg>

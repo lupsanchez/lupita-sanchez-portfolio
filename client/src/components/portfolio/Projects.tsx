@@ -122,19 +122,16 @@ export default function Projects() {
                 key={project.id}
                 className="border border-slate-200 hover:border-slate-300 overflow-hidden transition-all duration-200 group flex flex-col"
               >
-                <div className="h-48 overflow-hidden bg-slate-50">
-                  {project.imageUrl ? (
+                {project.imageUrl && (
+                  <div className="h-48 overflow-hidden bg-slate-50">
                     <img
                       src={project.imageUrl}
                       alt={project.title}
                       className="w-full h-full object-cover"
                     />
-                  ) : (
-                    <div className="w-full h-full bg-slate-100 flex items-center justify-center">
-                      <Code className="text-slate-400 h-12 w-12" />
-                    </div>
-                  )}
-                </div>
+                  </div>
+                )}
+                {!project.imageUrl && <div className="h-1 bg-slate-900" />}
                 <CardContent className="p-6 flex flex-col h-full">
                   <div className="flex items-start justify-between gap-2 mb-2">
                     <h3 className="text-xl font-semibold text-slate-900">

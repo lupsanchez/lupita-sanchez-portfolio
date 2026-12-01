@@ -1,5 +1,0 @@
-<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="500" fill="#E6F0E8"/>
-  <text x="400" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="600" fill="#1e3a28" text-anchor="middle" letter-spacing="-0.02em">Student Report Cards</text>
-  <text x="400" y="270" font-family="ui-monospace, monospace" font-size="22" fill="#2d4a38" text-anchor="middle">Next.js · React · TypeScript · Supabase · PostgreSQL</text>
-</svg>

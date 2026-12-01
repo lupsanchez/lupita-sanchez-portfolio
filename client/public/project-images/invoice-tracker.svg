@@ -1,7 +1,0 @@
-<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg">
-  <rect width="800" height="500" fill="#F3E8ED"/>
-  <text x="400" y="200" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="600" fill="#2d1e28" text-anchor="middle" letter-spacing="-0.02em">Invoice &amp; Tax</text>
-  <text x="400" y="260" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="600" fill="#2d1e28" text-anchor="middle" letter-spacing="-0.02em">Tracker</text>
-  <text x="400" y="310" font-family="ui-monospace, monospace" font-size="20" fill="#3d2e38" text-anchor="middle">React · TypeScript · Node.js</text>
-  <text x="400" y="340" font-family="ui-monospace, monospace" font-size="20" fill="#3d2e38" text-anchor="middle">Express · PostgreSQL</text>
-</svg>
