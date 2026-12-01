@@ -3,24 +3,24 @@ import { storage } from '../../lib/storage';
 import { staticProjects } from '../../../shared/staticData';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
-  const { courseId } = req.query;
+  const { id } = req.query;
 
-  if (typeof courseId !== 'string') {
+  if (typeof id !== 'string') {
     return res.status(400).json({ error: 'Invalid course ID' });
   }
 
   if (req.method === 'GET') {
     try {
       if (storage) {
-        const projects = await storage.getProjectsByCourse(courseId);
+        const projects = await storage.getProjectsByCourse(id);
         return res.status(200).json(projects);
       }
       // No database, use static data
-      const projects = staticProjects.filter(p => p.courseId === courseId);
+      const projects = staticProjects.filter(p => p.courseId === id);
       return res.status(200).json(projects);
     } catch (error) {
       console.error(`Error fetching projects, using static data: ${error}`);
-      const projects = staticProjects.filter(p => p.courseId === courseId);
+      const projects = staticProjects.filter(p => p.courseId === id);
       return res.status(200).json(projects);
     }
   }
