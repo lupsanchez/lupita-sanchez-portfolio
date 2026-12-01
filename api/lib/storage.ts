@@ -218,4 +218,6 @@ export class DatabaseStorage implements IStorage {
   }
 }
 
-export const storage = new DatabaseStorage();
+// Only use DatabaseStorage if we have a database connection
+import { db } from './db';
+export const storage = db ? new DatabaseStorage() : null;

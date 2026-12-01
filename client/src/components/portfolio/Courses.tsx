@@ -93,7 +93,7 @@ export default function Courses() {
           </div>
           <div className="flex items-center space-x-2">
             <Calendar className="h-4 w-4" />
-            <span>Expected graduation: August 2025</span>
+            <span>Graduated: August 2025</span>
           </div>
         </div>
       </div>
