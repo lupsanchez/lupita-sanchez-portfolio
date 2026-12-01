@@ -1,7 +1,7 @@
 [
   {
     "title": "TACMO Report Card Generator",
-    "description": "A Google Apps Script automation system serving approximately 600 students across multiple school sites that generates structured teacher gradebooks with standards-based trimester grading, attendance tracking, and data validation. Each gradebook includes sheets for class information, standards tracking across Fall/Winter/Spring terms, and ILP goals with trimester comments, with custom menu options to generate bilingual (English/Spanish) PDF report cards into organized class folders. This project has evolved into Student Report Cards, a full-featured web application.",
+    "description": "A Google Apps Script automation system built for The Academies Charter Management Organization (TACMO) that generates standards-based report cards for approximately 600 students across multiple school sites using a 1-4 proficiency scale plus E/S/P/N marks across attendance, honor code traits, ELA reading targets, math, science, history, Spanish, and electives. The system creates structured teacher gradebooks tracking trimester data with data validation, ILP goals, and comments, then automatically generates matching English and Spanish PDF report cards via custom menu options into organized class folders. This project has evolved into Student Report Cards, a full-featured web application.",
     "technologies": ["Google Apps Script", "JavaScript", "Google Sheets", "Google Drive API"],
     "githubUrl": null,
     "demoUrl": null,
