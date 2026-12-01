@@ -1,4 +1,4 @@
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight, Github, Linkedin, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import profileImage from "@assets/profile.jpg";
 
@@ -30,34 +30,62 @@ export default function Hero({ onTabChange }: HeroProps) {
   };
 
   return (
-    <section id="home" className="pt-16 py-20 gradient-bg">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <section id="home" className="pt-16 py-24 bg-gradient-to-br from-blue-600 via-blue-700 to-purple-700 relative overflow-hidden">
+      <div className="absolute inset-0 bg-grid-white/[0.05] bg-[size:32px_32px]" />
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative">
         <div className="text-center text-white">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
             Lupita Sanchez
           </h1>
           
-          <p className="text-xl sm:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
-            Software Engineer & Data | B.S. Computer Science, Magna Cum Laude
+          <p className="text-2xl sm:text-3xl text-blue-100 mb-4 max-w-3xl mx-auto font-medium">
+            Software Engineer & Data
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <p className="text-lg sm:text-xl text-blue-200 mb-10 max-w-2xl mx-auto">
+            Building practical solutions with 5+ years of IT experience | B.S. Computer Science, Magna Cum Laude
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button
               onClick={handleViewWork}
-              className="bg-white text-primary hover:bg-blue-50 shadow-lg hover:shadow-xl"
+              className="bg-white text-blue-700 hover:bg-blue-50 shadow-lg hover:shadow-xl font-semibold"
               size="lg"
             >
-              View My Projects
-              <ArrowRight className="ml-2 h-4 w-4" />
+              View Projects
+              <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
             <Button
-              onClick={handleGetInTouch}
+              asChild
               variant="outline"
-              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-primary"
+              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-700 font-semibold"
               size="lg"
             >
-              Get In Touch
-              <Mail className="ml-2 h-4 w-4" />
+              <a href="https://github.com/lupsanchez" target="_blank" rel="noopener noreferrer">
+                <Github className="mr-2 h-5 w-5" />
+                GitHub
+              </a>
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-700 font-semibold"
+              size="lg"
+            >
+              <a href="https://www.linkedin.com/in/lupita-sanchez-590a7256" target="_blank" rel="noopener noreferrer">
+                <Linkedin className="mr-2 h-5 w-5" />
+                LinkedIn
+              </a>
+            </Button>
+            <Button
+              variant="outline"
+              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-700 font-semibold opacity-50 cursor-not-allowed"
+              size="lg"
+              disabled
+              title="Resume coming soon"
+            >
+              <FileText className="mr-2 h-5 w-5" />
+              Resume (TODO)
             </Button>
           </div>
         </div>

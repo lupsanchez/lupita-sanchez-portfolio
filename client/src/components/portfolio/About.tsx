@@ -35,11 +35,6 @@ export default function About() {
     { name: "IntelliJ IDEA", color: "bg-indigo-100 text-indigo-800" },
   ];
 
-  const aiTools = [
-    { name: "Cursor", color: "bg-gray-100 text-gray-800" },
-    { name: "ChatGPT", color: "bg-green-100 text-green-800" },
-    { name: "Replit", color: "bg-orange-100 text-orange-800" },
-  ];
 
   return (
     <section id="about" className="py-20 bg-slate-50">
@@ -227,18 +222,6 @@ export default function About() {
                     </div>
                   </div>
 
-                  <div>
-                    <h4 className="font-medium text-slate-800 mb-2">
-                      AI-Assisted Development
-                    </h4>
-                    <div className="flex flex-wrap gap-2">
-                      {aiTools.map((tool) => (
-                        <Badge key={tool.name} className={tool.color}>
-                          {tool.name}
-                        </Badge>
-                      ))}
-                    </div>
-                  </div>
                 </div>
               </CardContent>
             </Card>

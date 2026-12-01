@@ -5,6 +5,8 @@ import {
   Smartphone,
   Globe,
   ArrowRight,
+  Github,
+  ExternalLink,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -113,52 +115,92 @@ export default function Projects() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {projects.map((project) => {
-            const IconComponent =
-              categoryIcons[project.category as keyof typeof categoryIcons] ||
-              categoryIcons.default;
-            const gradient =
-              categoryGradients[
-                project.category as keyof typeof categoryGradients
-              ] || categoryGradients.default;
-
             return (
               <Card
                 key={project.id}
-                className="card-hover border border-slate-200 overflow-hidden group"
+                className="card-hover border border-slate-200 overflow-hidden group flex flex-col"
               >
-                <div
-                  className={`h-48 bg-gradient-to-r ${gradient} flex items-center justify-center`}
-                >
-                  <IconComponent className="text-white text-4xl h-16 w-16" />
+                <div className="h-56 overflow-hidden bg-slate-100">
+                  {project.imageUrl ? (
+                    <img
+                      src={project.imageUrl}
+                      alt={project.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  ) : (
+                    <div className="w-full h-full bg-gradient-to-br from-blue-500 to-purple-500 flex items-center justify-center">
+                      <Code className="text-white h-16 w-16" />
+                    </div>
+                  )}
                 </div>
-                <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold text-slate-800 mb-3">
+                <CardContent className="p-6 flex-1 flex flex-col">
+                  <h3 className="text-2xl font-bold text-slate-800 mb-3">
                     {project.title}
                   </h3>
-                  <p className="text-slate-600 mb-4 leading-relaxed line-clamp-3">
+                  <p className="text-base text-slate-600 mb-4 leading-relaxed line-clamp-3 flex-1">
                     {project.description}
                   </p>
                   {project.technologies && project.technologies.length > 0 && (
                     <div className="flex flex-wrap gap-2 mb-4">
-                      {project.technologies.map((tech) => (
+                      {project.technologies.slice(0, 5).map((tech) => (
                         <Badge
                           key={tech}
                           variant="outline"
-                          className="bg-slate-50"
+                          className="bg-slate-50 text-sm"
                         >
                           {tech}
                         </Badge>
                       ))}
+                      {project.technologies.length > 5 && (
+                        <Badge variant="outline" className="bg-slate-50 text-sm">
+                          +{project.technologies.length - 5} more
+                        </Badge>
+                      )}
                     </div>
                   )}
-                  <Link href={`/projects/${project.id}`}>
-                    <Button variant="outline" className="w-full">
-                      View Details
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
-                  </Link>
+                  <div className="flex gap-3">
+                    {project.githubUrl && (
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        className="flex-1"
+                        asChild
+                      >
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <Github className="mr-2 h-4 w-4" />
+                          GitHub
+                        </a>
+                      </Button>
+                    )}
+                    {project.demoUrl && (
+                      <Button
+                        variant="default"
+                        size="sm"
+                        className="flex-1"
+                        asChild
+                      >
+                        <a
+                          href={project.demoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <ExternalLink className="mr-2 h-4 w-4" />
+                          Live Demo
+                        </a>
+                      </Button>
+                    )}
+                    {!project.githubUrl && !project.demoUrl && (
+                      <div className="flex-1 text-center text-sm text-slate-500 py-2">
+                        In Development
+                      </div>
+                    )}
+                  </div>
                 </CardContent>
               </Card>
             );

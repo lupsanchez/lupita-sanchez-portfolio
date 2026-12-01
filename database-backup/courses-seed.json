@@ -188,7 +188,7 @@
     "title": "CST 383: Introduction to Data Science",
     "credits": 4,
     "term": "Spring 2025 - Term A",
-    "description": "Provides students with key knowledge of race, gender, class and social justice especially in relation to technology in today's digital world. Students challenge the barriers of expertise, gender, race, class, and location that restrict wider access to and understanding of the production and usage of new technologies. Students will engage in a practical experience in the community via their service placements, which will provide depth and context for considering questions of justice, equality, social responsibilities and the complexities of technology and its societal impact. The course uses scenario based approach combining presentations, discussions, and reflections to allow students explore the relationship between critical reflection and action on the topics mentioned above.",
+    "description": "Introduction to data science with focus on data analysis, visualization, and machine learning. Students learn to collect, clean, analyze and interpret large datasets using Python and popular data science libraries. Topics include statistical analysis, predictive modeling, data visualization techniques, and communicating data-driven insights for decision-making.",
     "status": "completed",
     "learning_outcomes": [
       "Perform statistical analysis on large datasets",
@@ -210,7 +210,7 @@
     "title": "CST 336: Internet Programming",
     "credits": 4,
     "term": "Summer 2024 - Term B",
-    "description": "Survey of Telecomm and Data Comm Technology Fundamentals, Local Area Network, Wide Area Network, Internet and internetworking protocols including TCP/IP, network security and performance, emerging industry trends such as voice over the network and high speed networking. Designed as a foundation for students who wish to pursue more advanced network studies including certificate programs. Includes hands-on networking labs that incorporate Cisco CCNA lab components.",
+    "description": "Provides students with dynamic web application development knowledge and skills based on the client-server model. Coverage includes server-side programming, database connectivity, state management, security, and client-side technologies. Students develop interactive database-driven websites using modern web technologies and frameworks.",
     "status": "completed",
     "learning_outcomes": [
       "Develop full-stack web applications",
@@ -272,7 +272,7 @@
     "title": "CST 328: Digital Art and Design",
     "credits": 3,
     "term": "Fall 2024 - Term B",
-    "description": "Provides students with key knowledge of race, gender, class and social justice especially in relation to technology in today's digital world. Students challenge the barriers of expertise, gender, race, class, and location that restrict wider access to and understanding of the production and usage of new technologies. Students will engage in a practical experience in the community via their service placements, which will provide depth and context for considering questions of justice, equality, social responsibilities and the complexities of technology and its societal impact. The course uses scenario based approach combining presentations, discussions, and reflections to allow students explore the relationship between critical reflection and action on the topics mentioned above.",
+    "description": "Explores the design and production of digital artwork, multimedia projects, and interactive media. Students learn fundamental design principles, typography, color theory, and composition while working with professional design software. Emphasis on creating accessible, user-centered digital experiences through iterative prototyping and design thinking methodologies.",
     "status": "completed",
     "learning_outcomes": [
       "Create digital art and multimedia projects",
