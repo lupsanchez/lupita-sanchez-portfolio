@@ -1,0 +1,24 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+# --- added during Replit migration (Nov 2026) ---
+node_modules/
+dist/
+build/
+.next/
+.expo/
+.env
+.env.*
+!.env.example
+.cache/
+.local/
+.upm/
+.pythonlibs/
+.config/
+__pycache__/
+replit_zip_error_log.txt
+*.log
+.DS_Store

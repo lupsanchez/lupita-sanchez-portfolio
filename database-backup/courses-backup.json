@@ -1,0 +1,240 @@
+[
+  {
+    "id": "cst-363",
+    "title": "CST 363: Database Management",
+    "credits": 4,
+    "term": "Spring 2024 - Term A",
+    "description": "This course provides balanced coverage of database use and design, focusing on relational databases. Students will learn to design relational schemas, write SQL queries, access a DB programmatically, and perform database administration. Students will gain a working knowledge of the algorithms and data structures used in query evaluation and transaction processing. Students will also learn to apply newer database technologies such as XML, NoSQL, and Hadoop.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Design and normalize relational databases",
+      "Write complex SQL queries and stored procedures",
+      "Understand transaction management and concurrency",
+      "Optimize database performance"
+    ],
+    "skills": ["SQL", "Database Design", "MySQL", "Database Administration", "Normalization"],
+    "created_at": "2025-06-05T23:28:48.728023",
+    "updated_at": "2025-06-05T23:28:48.728023"
+  },
+  {
+    "id": "cst-300",
+    "title": "CST 300: Major ProSeminar",
+    "credits": 4,
+    "term": "Spring 2021 - Term A",
+    "description": "Helps students identify and articulate personal, professional, and social goals. Provides an integrated overview of the computer science and communication design majors and their requirements. Students develop a plan for their learning goals. Students learn writing, presentation, research and critical-thinking skills within the diversified fields of information technology and communication design. Students learn how to analyze, predict, and articulate trends in the academic, public service.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Understanding of CS career paths and opportunities",
+      "Academic planning and course sequencing",
+      "Professional development and networking skills",
+      "Research methodology and academic writing"
+    ],
+    "skills": ["Academic Planning", "Professional Development", "Research Methods"],
+    "created_at": "2025-06-05T23:28:48.673598",
+    "updated_at": "2025-06-05T23:28:48.673598"
+  },
+  {
+    "id": "cst-334",
+    "title": "CST 334: Operating Systems",
+    "credits": 4,
+    "term": "Spring 2024 - Term B",
+    "description": "Students in this course will learn about the use and design of modern operating systems, focusing on Linux. On the \"use\" side, students will learn the Linux command line, to write shell scripts, and to build programs with GNU utilities like awk, sed, and make. On the \"design\" side, students will develop a deep understanding of process management, memory management, file systems, and concurrency, and how they apply to modern technologies like virtualization and cloud computing.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Understand process scheduling and management",
+      "Implement memory management algorithms",
+      "Work with file systems and I/O operations",
+      "Program using system calls and threading"
+    ],
+    "skills": ["C Programming", "Unix/Linux", "System Programming", "Process Management", "Memory Management"],
+    "created_at": "2025-06-05T23:28:48.749709",
+    "updated_at": "2025-06-05T23:28:48.749709"
+  },
+  {
+    "id": "cst-462s",
+    "title": "CST 462S: Race, Gender, Class in the Digital World",
+    "credits": 3,
+    "term": "Fall 2024 - Term B",
+    "description": "Provides students with key knowledge of race, gender, class and social justice especially in relation to technology in today's digital world. Students challenge the barriers of expertise, gender, race, class, and location that restrict wider access to and understanding of the production and usage of new technologies. Students will engage in a practical experience in the community via their service placements, which will provide depth and context for considering questions of justice, equality, social responsibilities and the complexities of technology and its societal impact. The course uses scenario based approach combining presentations, discussions, and reflections to allow students explore the relationship between critical reflection and action on the topics mentioned above.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Analyze social impacts of technology on different communities",
+      "Understand ethical implications in computing",
+      "Examine diversity and inclusion in tech industry",
+      "Critique digital systems for bias and accessibility"
+    ],
+    "skills": ["Ethics in Computing", "Social Impact Analysis", "Critical Thinking", "Diversity & Inclusion"],
+    "created_at": "2025-06-05T23:28:48.835383",
+    "updated_at": "2025-06-05T23:28:48.835383"
+  },
+  {
+    "id": "cst-311",
+    "title": "CST 311: Introduction to Computer Networking",
+    "credits": 4,
+    "term": "Summer 2024 - Term A",
+    "description": "Survey of Telecomm and Data Comm Technology Fundamentals, Local Area Network, Wide Area Network, Internet and internetworking protocols including TCP/IP, network security and performance, emerging industry trends such as voice over the network and high speed networking. Designed as a foundation for students who wish to pursue more advanced network studies including certificate programs. Includes hands-on networking labs that incorporate Cisco CCNA lab components.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Understand network protocols and architecture",
+      "Analyze network performance and troubleshoot issues",
+      "Implement network applications and services",
+      "Configure and manage network security"
+    ],
+    "skills": ["Network Protocols", "TCP/IP", "Network Security", "Network Administration", "Python"],
+    "created_at": "2025-06-05T23:28:48.771721",
+    "updated_at": "2025-06-05T23:28:48.771721"
+  },
+  {
+    "id": "cst-370",
+    "title": "CST 370: Algorithms",
+    "credits": 4,
+    "term": "Fall 2024 - Term A",
+    "description": "Students learn important data structures in computer science and acquire fundamental algorithm design techniques to get the efficient solutions to several computing problems from various disciplines. Topics include the analysis of algorithm efficiency, hash, heap, graph, tree, sorting and searching, brute force, divide-and-conquer, decrease-and-conquer, transform-and-conquer, dynamic programming, and greedy programming.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Analyze algorithm complexity and efficiency",
+      "Implement fundamental data structures",
+      "Design and optimize algorithms",
+      "Solve complex computational problems"
+    ],
+    "skills": ["Algorithm Design", "Data Structures", "Complexity Analysis", "Python", "Problem Solving"],
+    "created_at": "2025-06-05T23:28:48.814629",
+    "updated_at": "2025-06-05T23:28:48.814629"
+  },
+  {
+    "id": "cst-338",
+    "title": "CST 338: Software Design",
+    "credits": 4,
+    "term": "Fall 2023 - Term B",
+    "description": "Prepares students for large-scale software development using software engineering principles and techniques. Coverage includes software process, requirements analysis and specification, software design, implementation, testing, and project management. Students are expected to work in teams to carry out a realistic software project.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Master object-oriented programming concepts",
+      "Apply design patterns to solve common problems",
+      "Understand software architecture principles",
+      "Develop large-scale software projects"
+    ],
+    "skills": ["Java", "Object-Oriented Programming", "Design Patterns", "Software Architecture"],
+    "created_at": "2025-06-05T23:28:48.705042",
+    "updated_at": "2025-06-05T23:28:48.705042"
+  },
+  {
+    "id": "cst-499",
+    "title": "CST 499: Directed Group Capstone",
+    "credits": 4,
+    "term": "Summer 2025 - Term B",
+    "description": "Culminating capstone project demonstrating mastery of computer science concepts. Team-based development of a significant software project with real-world applications.",
+    "status": "upcoming",
+    "learning_outcomes": [
+      "Demonstrate mastery of CS concepts",
+      "Complete a significant software project",
+      "Work effectively in project teams",
+      "Present technical work to stakeholders"
+    ],
+    "skills": ["Full-Stack Development", "Team Leadership", "Project Management", "Technical Presentation"],
+    "created_at": "2025-06-05T23:28:49.002771",
+    "updated_at": "2025-06-05T23:28:49.002771"
+  },
+  {
+    "id": "cst-438",
+    "title": "CST 438: Software Engineering",
+    "credits": 4,
+    "term": "Spring 2025 - Term B",
+    "description": "Software development lifecycle, project management, testing, and quality assurance. Focus on team collaboration, agile methodologies, and large-scale software project development.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Apply software engineering best practices",
+      "Work effectively in development teams",
+      "Implement testing and quality assurance",
+      "Manage software projects using agile methodologies"
+    ],
+    "skills": ["Agile Development", "Testing", "Team Collaboration", "Project Management", "Software Architecture"],
+    "created_at": "2025-06-05T23:28:48.94056",
+    "updated_at": "2025-06-05T23:28:48.94056"
+  },
+  {
+    "id": "cst-489",
+    "title": "CST 489: Capstone Project Planning",
+    "credits": 1,
+    "term": "Summer 2025 - Term A",
+    "description": "Students create a detailed proposal of a substantial, professional level project with an approval of the student's capstone advisor. Students learn and practice project planning, collaboration and writing skills required in the industry.",
+    "status": "current",
+    "learning_outcomes": [
+      "Plan and design capstone projects",
+      "Conduct research and literature reviews",
+      "Develop project proposals and timelines",
+      "Prepare for project implementation"
+    ],
+    "skills": ["Project Planning", "Research Methods", "Technical Writing", "Timeline Management"],
+    "created_at": "2025-06-05T23:28:48.982528",
+    "updated_at": "2025-06-05T23:28:48.982528"
+  },
+  {
+    "id": "cst-383",
+    "title": "CST 383: Introduction to Data Science",
+    "credits": 4,
+    "term": "Spring 2025 - Term A",
+    "description": "Provides students with key knowledge of race, gender, class and social justice especially in relation to technology in today's digital world. Students challenge the barriers of expertise, gender, race, class, and location that restrict wider access to and understanding of the production and usage of new technologies. Students will engage in a practical experience in the community via their service placements, which will provide depth and context for considering questions of justice, equality, social responsibilities and the complexities of technology and its societal impact. The course uses scenario based approach combining presentations, discussions, and reflections to allow students explore the relationship between critical reflection and action on the topics mentioned above.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Perform statistical analysis on large datasets",
+      "Create effective data visualizations",
+      "Apply machine learning algorithms",
+      "Communicate data insights effectively"
+    ],
+    "skills": ["Python", "Pandas", "Matplotlib", "Scikit-learn", "Statistical Analysis", "Machine Learning"],
+    "created_at": "2025-06-05T23:28:48.919894",
+    "updated_at": "2025-06-05T23:28:48.919894"
+  },
+  {
+    "id": "cst-336",
+    "title": "CST 336: Internet Programming",
+    "credits": 4,
+    "term": "Summer 2024 - Term B",
+    "description": "Survey of Telecomm and Data Comm Technology Fundamentals, Local Area Network, Wide Area Network, Internet and internetworking protocols including TCP/IP, network security and performance, emerging industry trends such as voice over the network and high speed networking. Designed as a foundation for students who wish to pursue more advanced network studies including certificate programs. Includes hands-on networking labs that incorporate Cisco CCNA lab components.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Develop full-stack web applications",
+      "Understand client-server architecture",
+      "Implement secure web applications",
+      "Use modern web development frameworks"
+    ],
+    "skills": ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "Web Security"],
+    "created_at": "2025-06-05T23:28:48.793936",
+    "updated_at": "2025-06-05T23:28:48.793936"
+  },
+  {
+    "id": "cst-329",
+    "title": "CST 329: Reasoning with Logic",
+    "credits": 3,
+    "term": "Summer 2025 - Term A",
+    "description": "Logical reasoning in computer science, formal methods, and mathematical proof techniques. Focus on propositional logic, predicate logic, and their applications in computing.",
+    "status": "current",
+    "learning_outcomes": [
+      "Apply logical reasoning to problem solving",
+      "Understand formal methods in computer science",
+      "Construct mathematical proofs",
+      "Use logic in algorithm verification"
+    ],
+    "skills": ["Logical Reasoning", "Formal Methods", "Mathematical Proofs", "Critical Thinking"],
+    "created_at": "2025-06-05T23:28:48.961833",
+    "updated_at": "2025-06-05T23:28:48.961833"
+  },
+  {
+    "id": "cst-328",
+    "title": "CST 328: Digital Art and Design",
+    "credits": 3,
+    "term": "Fall 2024 - Term B",
+    "description": "Provides students with key knowledge of race, gender, class and social justice especially in relation to technology in today's digital world. Students challenge the barriers of expertise, gender, race, class, and location that restrict wider access to and understanding of the production and usage of new technologies. Students will engage in a practical experience in the community via their service placements, which will provide depth and context for considering questions of justice, equality, social responsibilities and the complexities of technology and its societal impact. The course uses scenario based approach combining presentations, discussions, and reflections to allow students explore the relationship between critical reflection and action on the topics mentioned above.",
+    "status": "completed",
+    "learning_outcomes": [
+      "Create digital art and multimedia projects",
+      "Apply design principles to digital media",
+      "Use professional design software and tools",
+      "Develop interactive and accessible designs"
+    ],
+    "skills": ["Digital Design", "Creative Technology", "Design Software", "Interactive Media", "Visual Communication"],
+    "created_at": "2025-06-05T23:28:48.898943",
+    "updated_at": "2025-06-05T23:28:48.898943"
+  }
+]
