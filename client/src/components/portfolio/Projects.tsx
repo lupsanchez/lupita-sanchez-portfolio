@@ -135,7 +135,7 @@ export default function Projects() {
                     </div>
                   )}
                 </div>
-                <CardContent className="p-6 flex-1 flex flex-col">
+                <CardContent className="p-6 flex flex-col h-full">
                   <div className="flex items-start justify-between gap-2 mb-2">
                     <h3 className="text-xl font-semibold text-slate-900">
                       {project.title}
@@ -146,64 +146,68 @@ export default function Projects() {
                       </Badge>
                     )}
                   </div>
-                  <p className="text-sm text-slate-600 mb-4 leading-relaxed flex-1 overflow-hidden" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical' }}>
-                    {project.summary || project.description}
-                  </p>
-                  {project.technologies && project.technologies.length > 0 && (
-                    <div className="flex flex-wrap gap-1.5 mb-4">
-                      {project.technologies.slice(0, 5).map((tech) => (
-                        <Badge
-                          key={tech}
-                          variant="outline"
-                          className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal"
-                        >
-                          {tech}
-                        </Badge>
-                      ))}
-                      {project.technologies.length > 5 && (
-                        <Badge variant="outline" className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal">
-                          +{project.technologies.length - 5} more
-                        </Badge>
-                      )}
-                    </div>
-                  )}
-                  {(project.githubUrl || project.demoUrl) && (
-                    <div className="flex gap-2">
-                      {project.githubUrl && (
-                        <Button
-                          variant="outline"
-                          size="sm"
-                          className="flex-1 text-sm border-slate-300 text-slate-700 hover:bg-slate-50"
-                          asChild
-                        >
-                          <a
-                            href={project.githubUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                  <div className="mb-4 overflow-hidden" style={{ maxHeight: 'calc(1.5rem * 3)' }}>
+                    <p className="text-sm text-slate-600 leading-relaxed" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+                      {project.summary || project.description}
+                    </p>
+                  </div>
+                  <div className="mt-auto">
+                    {project.technologies && project.technologies.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5 mb-4">
+                        {project.technologies.slice(0, 5).map((tech) => (
+                          <Badge
+                            key={tech}
+                            variant="outline"
+                            className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal"
                           >
-                            <Github className="mr-1.5 h-4 w-4" />
-                            GitHub
-                          </a>
-                        </Button>
-                      )}
-                      {project.demoUrl && (
-                        <Button
-                          size="sm"
-                          className="flex-1 text-sm bg-slate-900 hover:bg-slate-800 text-white"
-                          asChild
-                        >
-                          <a
-                            href={project.demoUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
+                            {tech}
+                          </Badge>
+                        ))}
+                        {project.technologies.length > 5 && (
+                          <Badge variant="outline" className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal">
+                            +{project.technologies.length - 5} more
+                          </Badge>
+                        )}
+                      </div>
+                    )}
+                    {(project.githubUrl || project.demoUrl) && (
+                      <div className="flex gap-2">
+                        {project.githubUrl && (
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="flex-1 text-sm border-slate-300 text-slate-700 hover:bg-slate-50"
+                            asChild
                           >
-                            <ExternalLink className="mr-1.5 h-4 w-4" />
-                            Live Demo
-                          </a>
-                        </Button>
-                      )}
-                    </div>
-                  )}
+                            <a
+                              href={project.githubUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              <Github className="mr-1.5 h-4 w-4" />
+                              GitHub
+                            </a>
+                          </Button>
+                        )}
+                        {project.demoUrl && (
+                          <Button
+                            size="sm"
+                            className="flex-1 text-sm bg-slate-900 hover:bg-slate-800 text-white"
+                            asChild
+                          >
+                            <a
+                              href={project.demoUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              <ExternalLink className="mr-1.5 h-4 w-4" />
+                              Live Demo
+                            </a>
+                          </Button>
+                        )}
+                      </div>
+                    )}
+                  </div>
                 </CardContent>
               </Card>
             );
