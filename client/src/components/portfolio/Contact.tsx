@@ -94,7 +94,7 @@ export default function Contact() {
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    placeholder="your.email@example.com"
+                    placeholder="you@example.com"
                     required
                     className="border-slate-300 focus:ring-2 focus:ring-slate-900 focus:border-transparent"
                   />

@@ -238,8 +238,8 @@ export const staticPortfolioProjects: PortfolioProject[] = [
     featured: false,
     category: "Data Science",
     status: "completed",
-    createdAt: new Date("2024-05-15"),
-    updatedAt: new Date("2024-05-15")
+    createdAt: new Date("2025-02-01"),
+    updatedAt: new Date("2025-02-01")
   },
   {
     id: 2,
@@ -265,7 +265,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
     description: "An application to help users find and track the best deals and prices. Currently in active development.",
     technologies: ["React", "TypeScript", "Supabase", "PostgreSQL"],
     githubUrl: "https://github.com/lupsanchez/FrugalFindr",
-    demoUrl: null,
+    demoUrl: "https://frugal-findr.vercel.app",
     imageUrl: null,
     featured: true,
     category: "Full-Stack",
@@ -279,7 +279,7 @@ export const staticPortfolioProjects: PortfolioProject[] = [
     accentColor: "#A86B85",
     summary: "Business management tool for invoice generation and tax tracking. Improves workflow efficiency and financial record-keeping.",
     description: "A business management tool built for my dad's business to streamline invoice generation and tax tracking. Improves workflow efficiency and financial record-keeping.",
-    technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase"],
     githubUrl: null,
     demoUrl: null,
     imageUrl: null,

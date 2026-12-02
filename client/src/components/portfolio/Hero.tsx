@@ -1,4 +1,4 @@
-import { ArrowRight, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Github, Linkedin, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import profileImage from "@assets/profile.jpg";
 
@@ -76,19 +76,16 @@ export default function Hero({ onTabChange }: HeroProps) {
                 LinkedIn
               </a>
             </Button>
-            {/* TODO: Add Resume button once public resume file is available
             <Button
               asChild
               variant="outline"
-              className="border-slate-300 text-slate-700 hover:bg-slate-50 font-medium"
               size="lg"
             >
-              <a href="/path/to/resume.pdf" target="_blank" rel="noopener noreferrer">
-                <FileText className="mr-2 h-4 w-4" />
+              <a href="/Lupita_Sanchez_Resume.pdf" target="_blank" rel="noopener noreferrer" download>
+                <FileText className="h-4 w-4" />
                 Resume
               </a>
             </Button>
-            */}
           </div>
         </div>
       </div>
