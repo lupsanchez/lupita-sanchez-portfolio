@@ -136,8 +136,8 @@
     "description": "Data analysis project examining factors affecting student academic performance with predictive modeling and interactive visualizations.",
     "technologies": ["Python", "Pandas", "Matplotlib", "Scikit-learn"],
     "video_url": "https://drive.google.com/file/d/113IU3CJKwrH_LHQ7x-hbuSqNhAEAzTvY/view?usp=sharing",
-    "github_url": "https://github.com/vosk5271/CST-383-Team-Project",
-    "demo_url": "",
+    "github_url": null,
+    "demo_url": "https://colab.research.google.com/drive/12_pb78gVPk7B4u6r-8MqKGKEe1ZZ2oBZ",
     "document_url": "https://colab.research.google.com/drive/1YpANZcmjxcr-sTACoIIfwgCcpbPfMQle?usp=sharing",
     "created_at": "2025-06-05T23:28:49.193062",
     "updated_at": "2025-06-05T23:28:49.193062"
