@@ -22,6 +22,21 @@
     "status": "in_development"
   },
   {
+    "id": 6,
+    "title": "California EV Adoption Analysis",
+    "description": "CST 383 (Introduction to Data Science) team project at CSUMB. We analyzed the California DMV \"Vehicle Fuel Type Count by ZIP Code\" dataset joined with state personal income tax statistics (AGI per return) by ZIP code. Work included data cleaning and feature engineering (vehicle age, EV/hybrid flag, ZIP-level EV share), exploratory analysis with bar charts, trend lines, and heatmaps, statistical testing of urban vs. rural EV adoption, and Random Forest / Gradient Boosting models to predict EV adoption and fuel type. Adding the income data improved one predictive model by about 10%. Findings: Toyota leads total registrations, EV/hybrid share is rising steadily, and adoption is highest in higher-income urban areas.",
+    "summary": "Team data science project analyzing California DMV vehicle registrations by ZIP code to model EV and hybrid adoption across regions and income levels.",
+    "technologies": ["Python", "Pandas", "scikit-learn", "Matplotlib", "Seaborn", "SciPy"],
+    "github_url": "https://github.com/vosk5271/CST-383-Team-Project",
+    "demo_url": null,
+    "image_url": null,
+    "featured": false,
+    "status": "completed",
+    "created_at": "2024-05-15T00:00:00Z",
+    "updated_at": "2024-05-15T00:00:00Z",
+    "accent_color": "#64748B"
+  },
+  {
     "title": "SigArt",
     "description": "Built a community-driven web application for Final Fantasy XIV art events (\"art parties\"). Designed and implemented a relational database using Supabase (Postgres) with normalized schema and foreign key constraints. Developed event creation, RSVP management, and artwork sharing with data validation, user authentication (Google OAuth, email sign-in), and dynamic updates via a React + Express frontend/backend stack. Integrated Cloudflare R2 for image storage and deployed with Netlify and Render.",
     "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase", "PostgreSQL", "Google OAuth", "Cloudflare R2"],
