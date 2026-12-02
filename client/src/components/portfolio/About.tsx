@@ -117,7 +117,7 @@ export default function About() {
             <Card className="shadow-lg border border-slate-200">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mr-3">
+                  <div className="w-12 h-12 bg-slate-900 rounded-lg flex items-center justify-center mr-3">
                     <Lightbulb className="text-white h-6 w-6" />
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
@@ -161,7 +161,7 @@ export default function About() {
             <Card className="shadow-lg border border-slate-200">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mr-3">
+                  <div className="w-12 h-12 bg-slate-900 rounded-lg flex items-center justify-center mr-3">
                     <Wrench className="text-white h-6 w-6" />
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
