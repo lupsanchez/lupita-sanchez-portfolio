@@ -187,7 +187,7 @@ export default function Projects() {
                             rel="noopener noreferrer"
                           >
                             <ExternalLink className="h-4 w-4" />
-                            Live Demo
+                            {project.demoUrl.includes('colab.research.google.com') ? 'View Notebook' : 'Live Demo'}
                           </a>
                         </Button>
                       )}
