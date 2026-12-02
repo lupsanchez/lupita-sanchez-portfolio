@@ -5,51 +5,42 @@ import profileImage from "@assets/profile.jpg";
 
 export default function About() {
   const programmingLanguages = [
-    { name: "TypeScript", color: "bg-blue-100 text-blue-800" },
-    { name: "JavaScript", color: "bg-yellow-100 text-yellow-800" },
-    { name: "Python", color: "bg-sky-100 text-sky-800" },
-    { name: "Java", color: "bg-red-100 text-red-800" },
-    { name: "C++", color: "bg-purple-100 text-purple-800" },
+    { name: "TypeScript", color: "bg-slate-100 text-slate-700" },
+    { name: "JavaScript", color: "bg-slate-100 text-slate-700" },
+    { name: "Python", color: "bg-slate-100 text-slate-700" },
+    { name: "SQL", color: "bg-slate-100 text-slate-700" },
   ];
 
   const webTechnologies = [
-    { name: "React", color: "bg-cyan-100 text-cyan-800" },
-    { name: "HTML", color: "bg-orange-100 text-orange-800" },
-    { name: "CSS", color: "bg-blue-100 text-blue-800" },
-    { name: "Firebase", color: "bg-amber-100 text-amber-800" },
-    { name: "Supabase", color: "bg-green-100 text-green-800" },
+    { name: "React", color: "bg-slate-100 text-slate-700" },
+    { name: "Node.js", color: "bg-slate-100 text-slate-700" },
+    { name: "Express", color: "bg-slate-100 text-slate-700" },
+    { name: "Supabase", color: "bg-slate-100 text-slate-700" },
+    { name: "PostgreSQL", color: "bg-slate-100 text-slate-700" },
   ];
 
   const tools = [
-    { name: "Git", color: "bg-gray-100 text-gray-800" },
-    { name: "Docker", color: "bg-blue-100 text-blue-800" },
-    { name: "Figma", color: "bg-purple-100 text-purple-800" },
-    { name: "Mininet", color: "bg-yellow-100 text-yellow-800" },
+    { name: "Git", color: "bg-slate-100 text-slate-700" },
+    { name: "Pandas", color: "bg-slate-100 text-slate-700" },
+    { name: "Figma", color: "bg-slate-100 text-slate-700" },
   ];
 
   const databases = [
-    { name: "SQL", color: "bg-cyan-100 text-cyan-800" },
-    { name: "PostgreSQL", color: "bg-gray-100 text-gray-800" },
-    { name: "MySQL", color: "bg-purple-100 text-purple-800" },
-    { name: "Firebase Firestore (NoSQL)", color: "bg-orange-100 text-orange-800" },
+    { name: "PostgreSQL", color: "bg-slate-100 text-slate-700" },
+    { name: "MySQL", color: "bg-slate-100 text-slate-700" },
   ];
 
   const devEnvironments = [
-    { name: "VS Code", color: "bg-blue-100 text-blue-800" },
-    { name: "IntelliJ IDEA", color: "bg-indigo-100 text-indigo-800" },
+    { name: "VS Code", color: "bg-slate-100 text-slate-700" },
+    { name: "IntelliJ IDEA", color: "bg-slate-100 text-slate-700" },
   ];
 
-  const aiTools = [
-    { name: "Cursor", color: "bg-gray-100 text-gray-800" },
-    { name: "ChatGPT", color: "bg-green-100 text-green-800" },
-    { name: "Replit", color: "bg-orange-100 text-orange-800" },
-  ];
 
   return (
-    <section id="about" className="py-20 bg-slate-50">
+    <section id="about" className="py-20 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-8">
+        <div className="mb-12">
+          <h2 className="text-3xl font-bold text-slate-900 mb-3 tracking-tight">
             About Me
           </h2>
 
@@ -63,21 +54,19 @@ export default function About() {
             </div>
 
             <p className="text-xl text-slate-600 mb-4 max-w-2xl mx-auto">
-              Building practical software solutions from real-world IT
-              experience.
+              Building practical software solutions with 5+ years of IT experience supporting production systems.
             </p>
           </div>
 
           <div className="max-w-3xl mx-auto mb-8">
-            <Card className="shadow-lg border border-slate-200 bg-gradient-to-r from-blue-50 to-purple-50">
+            <Card className="border border-slate-200 bg-slate-50">
               <CardContent className="p-8">
                 <p className="text-lg text-slate-700 leading-relaxed">
-                  I’m a software developer with a background in IT support,
-                  systems troubleshooting, and technical problem-solving. My
-                  experience supporting real users and managing technology
-                  environments led me to software development, where I enjoy
-                  building web applications and tools that improve workflows,
-                  organize data, and solve practical problems.
+                  I'm a software engineer and recent Computer Science graduate (B.S., Magna Cum Laude, CSU Monterey Bay, Aug 2025, 3.93 GPA) 
+                  with 5+ years of experience as an IT Technician at Visalia Unified School District (2021-present), 
+                  where I support production systems serving thousands of users. I'm seeking remote early-career roles in 
+                  software engineering, full-stack development, and data, where I can apply my technical problem-solving skills 
+                  and experience building practical web applications.
                 </p>
               </CardContent>
             </Card>
@@ -106,15 +95,20 @@ export default function About() {
                       California State University, Monterey Bay
                     </p>
                     <p className="text-sm text-slate-500">
-                      Graduated August 2025
+                      Graduated August 2025 | Magna Cum Laude | GPA: 3.93
                     </p>
                   </div>
 
                   <div>
                     <h4 className="font-medium text-slate-800">
-                      Associate of Arts - Math & Science
+                      IT Technician
                     </h4>
-                    <p className="text-slate-600">Completed 2021</p>
+                    <p className="text-slate-600">
+                      Visalia Unified School District
+                    </p>
+                    <p className="text-sm text-slate-500">
+                      2021 - Present | Supporting production systems for 5+ years
+                    </p>
                   </div>
                 </div>
               </CardContent>
@@ -123,7 +117,7 @@ export default function About() {
             <Card className="shadow-lg border border-slate-200">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mr-3">
+                  <div className="w-12 h-12 bg-slate-900 rounded-lg flex items-center justify-center mr-3">
                     <Lightbulb className="text-white h-6 w-6" />
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
@@ -133,10 +127,9 @@ export default function About() {
 
                 <p className="text-slate-600 leading-relaxed">
                   I enjoy learning quickly, building iteratively, and using
-                  modern tools to improve development speed and quality. I use
-                  tools like ChatGPT, Cursor, and Replit to prototype, debug,
-                  and explore ideas faster while strengthening my understanding
-                  of the underlying systems and code.
+                  modern development tools to improve speed and quality. My IT background 
+                  gives me a practical understanding of how systems work in production, 
+                  which helps me build more robust and user-focused applications.
                 </p>
               </CardContent>
             </Card>
@@ -168,7 +161,7 @@ export default function About() {
             <Card className="shadow-lg border border-slate-200">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
-                  <div className="w-12 h-12 bg-accent rounded-lg flex items-center justify-center mr-3">
+                  <div className="w-12 h-12 bg-slate-900 rounded-lg flex items-center justify-center mr-3">
                     <Wrench className="text-white h-6 w-6" />
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
@@ -229,18 +222,6 @@ export default function About() {
                     </div>
                   </div>
 
-                  <div>
-                    <h4 className="font-medium text-slate-800 mb-2">
-                      AI-Assisted Development
-                    </h4>
-                    <div className="flex flex-wrap gap-2">
-                      {aiTools.map((tool) => (
-                        <Badge key={tool.name} className={tool.color}>
-                          {tool.name}
-                        </Badge>
-                      ))}
-                    </div>
-                  </div>
                 </div>
               </CardContent>
             </Card>

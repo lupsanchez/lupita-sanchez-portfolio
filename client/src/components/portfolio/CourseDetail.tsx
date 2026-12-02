@@ -97,10 +97,10 @@ export default function CourseDetail({ courseId }: CourseDetailProps) {
 
   const getStatusColor = (status: string) => {
     switch (status) {
-      case "completed": return "bg-green-100 text-green-800";
-      case "current": return "bg-blue-100 text-blue-800";
-      case "upcoming": return "bg-gray-100 text-gray-800";
-      default: return "bg-gray-100 text-gray-800";
+      case "completed": return "bg-slate-100 text-slate-700";
+      case "current": return "bg-slate-100 text-slate-700";
+      case "upcoming": return "bg-slate-100 text-slate-700";
+      default: return "bg-slate-100 text-slate-700";
     }
   };
 
@@ -129,45 +129,45 @@ export default function CourseDetail({ courseId }: CourseDetailProps) {
             </div>
 
             {/* Course Header */}
-            <div className="bg-gradient-to-r from-blue-50 to-purple-50 p-6 rounded-lg">
+            <div className="bg-slate-50 border border-slate-200 p-6 rounded-lg">
               <div className="flex justify-between items-start mb-4">
                 <div>
-                  <h1 className="text-3xl font-bold text-gray-900 mb-2">
+                  <h1 className="text-3xl font-bold text-slate-900 mb-2 tracking-tight">
                     {course.title}
                   </h1>
-                  <div className="flex items-center space-x-4 text-sm text-gray-600">
-                    <div className="flex items-center space-x-1">
+                  <div className="flex items-center gap-4 text-sm text-slate-600">
+                    <div className="flex items-center gap-1.5">
                       <Calendar className="h-4 w-4" />
                       <span>{course.term}</span>
                     </div>
-                    <div className="flex items-center space-x-1">
+                    <div className="flex items-center gap-1.5">
                       <BookOpen className="h-4 w-4" />
                       <span>{course.credits} {course.credits === 1 ? 'credit' : 'credits'}</span>
                     </div>
                   </div>
                 </div>
-                <Badge className={getStatusColor(course.status)}>
+                <Badge className={getStatusColor(course.status)} variant="secondary">
                   {getStatusText(course.status)}
                 </Badge>
               </div>
               
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-slate-700 leading-relaxed">
                 {course.description}
               </p>
             </div>
 
             {/* Learning Outcomes */}
-            <Card>
+            <Card className="border border-slate-200">
               <CardContent className="p-6">
-                <h3 className="text-xl font-semibold mb-4 flex items-center">
-                  <GraduationCap className="h-5 w-5 mr-2 text-blue-600" />
+                <h3 className="text-lg font-semibold mb-4 flex items-center text-slate-900">
+                  <GraduationCap className="h-5 w-5 mr-2 text-slate-600" />
                   Learning Outcomes
                 </h3>
-                <ul className="space-y-2">
+                <ul className="space-y-2.5">
                   {course.learningOutcomes?.map((outcome, index) => (
                     <li key={index} className="flex items-start">
-                      <span className="inline-block w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                      <span className="text-gray-700">{outcome}</span>
+                      <span className="inline-block w-1.5 h-1.5 bg-slate-900 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                      <span className="text-sm text-slate-700 leading-relaxed">{outcome}</span>
                     </li>
                   ))}
                 </ul>
@@ -175,12 +175,12 @@ export default function CourseDetail({ courseId }: CourseDetailProps) {
             </Card>
 
             {/* Skills & Technologies */}
-            <Card>
+            <Card className="border border-slate-200">
               <CardContent className="p-6">
-                <h3 className="text-xl font-semibold mb-4">Skills & Technologies</h3>
-                <div className="flex flex-wrap gap-2">
+                <h3 className="text-lg font-semibold mb-4 text-slate-900">Skills & Technologies</h3>
+                <div className="flex flex-wrap gap-1.5">
                   {course.skills?.map((skill, index) => (
-                    <Badge key={index} variant="outline" className="bg-gray-50">
+                    <Badge key={index} variant="outline" className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal">
                       {skill}
                     </Badge>
                   ))}
@@ -190,13 +190,13 @@ export default function CourseDetail({ courseId }: CourseDetailProps) {
 
             {/* Course Projects */}
             {projects.length > 0 && (
-              <Card>
+              <Card className="border border-slate-200">
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold mb-4">Course Projects</h3>
+                  <h3 className="text-lg font-semibold mb-4 text-slate-900">Course Projects</h3>
                   <div className="space-y-4">
                     {projects.map((project) => (
-                      <div key={project.id} className="border border-gray-200 rounded-lg p-4 hover:shadow-md transition-shadow">
-                        <h4 className="text-lg font-medium mb-2">{project.name}</h4>
+                      <div key={project.id} className="border border-slate-200 rounded-lg p-4 hover:border-slate-300 transition-all">
+                        <h4 className="text-base font-semibold mb-2 text-slate-900">{project.name}</h4>
                         <p className="text-gray-600 mb-3">{project.description}</p>
                         
                         {project.technologies && project.technologies.length > 0 && (
@@ -224,7 +224,7 @@ export default function CourseDetail({ courseId }: CourseDetailProps) {
                             <Button size="sm" variant="outline" asChild>
                               <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
                                 <ExternalLink className="h-4 w-4 mr-1" />
-                                Demo
+                                {project.demoUrl.includes('colab.research.google.com') ? 'Notebook' : 'Demo'}
                               </a>
                             </Button>
                           )}

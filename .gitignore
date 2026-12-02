@@ -22,3 +22,6 @@ __pycache__/
 replit_zip_error_log.txt
 *.log
 .DS_Store
+
+# Vercel build output
+.vercel/

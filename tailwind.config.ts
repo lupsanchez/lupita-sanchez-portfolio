@@ -4,6 +4,11 @@ export default {
   darkMode: ["class"],
   content: ["./client/index.html", "./client/src/**/*.{js,jsx,ts,tsx}"],
   theme: {
+    fontFamily: {
+      'heading': ['Century Gothic', 'CenturyGothic', 'Questrial', 'Didact Gothic', 'sans-serif'],
+      'body': ['Avenir Next', 'Avenir', 'Nunito Sans', 'system-ui', 'sans-serif'],
+      'sans': ['Avenir Next', 'Avenir', 'Nunito Sans', 'system-ui', 'sans-serif'],
+    },
     extend: {
       borderRadius: {
         lg: "var(--radius)",

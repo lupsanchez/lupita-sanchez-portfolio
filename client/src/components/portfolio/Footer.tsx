@@ -8,10 +8,9 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold mb-4">Lupita Sanchez</h3>
             <p className="text-slate-300 leading-relaxed">
-              Computer Science student passionate about turning IT experience
-              into innovative software solutions.
+              Software Engineer with a B.S. in Computer Science (Magna Cum Laude, CSU Monterey Bay) 
+              and 5+ years of IT experience. Seeking remote roles in software engineering, full-stack, and data.
             </p>
-            <p className="text-slate-300 mt-4">Graduated: August 2025</p>
           </div>
 
           <div>
@@ -20,22 +19,31 @@ export default function Footer() {
               <div className="flex items-center">
                 <Mail className="h-5 w-5 mr-3 text-slate-400" />
                 <a
-                  href="mailto:lupsanchezortiz@gmail.com"
+                  href="https://www.linkedin.com/in/lupita-sanchez-590a7256"
                   className="text-slate-300 hover:text-white transition-colors duration-200"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                  lupitaaimeesanchez@gmail.com
+                  LinkedIn Profile
                 </a>
               </div>
               <div className="flex items-center">
                 <Github className="h-5 w-5 mr-3 text-slate-400" />
-                <span className="text-slate-300">github.com/lupsanchez</span>
+                <a
+                  href="https://github.com/lupsanchez"
+                  className="text-slate-300 hover:text-white transition-colors duration-200"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  github.com/lupsanchez
+                </a>
               </div>
             </div>
           </div>
         </div>
 
         <div className="border-t border-slate-600 mt-8 pt-8 text-center">
-          <p className="text-slate-400">&copy; 2024 Lupita Sanchez</p>
+          <p className="text-slate-400">&copy; 2026 Lupita Sanchez</p>
         </div>
       </div>
     </footer>

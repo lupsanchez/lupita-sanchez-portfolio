@@ -5,6 +5,8 @@ import {
   Smartphone,
   Globe,
   ArrowRight,
+  Github,
+  ExternalLink,
 } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -103,62 +105,99 @@ export default function Projects() {
   return (
     <section id="projects" className="py-20 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
+        <div className="mb-12">
+          <h2 className="text-3xl font-bold text-slate-900 mb-3 tracking-tight">
             Featured Projects
           </h2>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+          <p className="text-base text-slate-600 max-w-2xl">
             Here are some of the projects I've worked on that showcase my skills
             in full-stack development and problem-solving.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project) => {
-            const IconComponent =
-              categoryIcons[project.category as keyof typeof categoryIcons] ||
-              categoryIcons.default;
-            const gradient =
-              categoryGradients[
-                project.category as keyof typeof categoryGradients
-              ] || categoryGradients.default;
-
+            const accentColor = (project as any).accentColor || '#64748B';
             return (
               <Card
                 key={project.id}
-                className="card-hover border border-slate-200 overflow-hidden group"
+                className="border border-slate-200 hover:border-slate-300 overflow-hidden transition-all duration-200 group flex flex-col"
               >
-                <div
-                  className={`h-48 bg-gradient-to-r ${gradient} flex items-center justify-center`}
-                >
-                  <IconComponent className="text-white text-4xl h-16 w-16" />
-                </div>
-                <CardContent className="p-6">
-                  <h3 className="text-xl font-semibold text-slate-800 mb-3">
-                    {project.title}
-                  </h3>
-                  <p className="text-slate-600 mb-4 leading-relaxed line-clamp-3">
-                    {project.description}
-                  </p>
-                  {project.technologies && project.technologies.length > 0 && (
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      {project.technologies.map((tech) => (
-                        <Badge
-                          key={tech}
+                <div className="h-[3px]" style={{ backgroundColor: accentColor }} />
+                <CardContent className="p-6 flex flex-col flex-1">
+                  <div className="flex items-start justify-between gap-2 mb-2">
+                    <h3 className="text-xl font-semibold text-slate-900">
+                      {project.title}
+                    </h3>
+                    {project.status === 'in_development' && (
+                      <Badge variant="secondary" className="bg-slate-100 text-slate-700 text-xs font-normal whitespace-nowrap">
+                        In Development
+                      </Badge>
+                    )}
+                  </div>
+                  <div className="mb-4 overflow-hidden" style={{ maxHeight: 'calc(1.5rem * 3)' }}>
+                    <p className="text-sm text-slate-600 leading-relaxed" style={{ display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+                      {project.summary || project.description}
+                    </p>
+                  </div>
+                  <div className="mt-auto">
+                    {project.technologies && project.technologies.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5 mb-3" style={{ minHeight: '32px' }}>
+                        {project.technologies.slice(0, 5).map((tech) => (
+                          <Badge
+                            key={tech}
+                            variant="outline"
+                            className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal"
+                          >
+                            {tech}
+                          </Badge>
+                        ))}
+                        {project.technologies.length > 5 && (
+                          <Badge variant="outline" className="bg-slate-50 border-slate-200 text-slate-600 text-xs font-normal">
+                            +{project.technologies.length - 5} more
+                          </Badge>
+                        )}
+                      </div>
+                    )}
+                    <div className="flex gap-2" style={{ minHeight: '40px' }}>
+                      {project.githubUrl && (
+                        <Button
                           variant="outline"
-                          className="bg-slate-50"
+                          className="flex-1"
+                          asChild
                         >
-                          {tech}
-                        </Badge>
-                      ))}
+                          <a
+                            href={project.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <Github className="h-4 w-4" />
+                            GitHub
+                          </a>
+                        </Button>
+                      )}
+                      {project.demoUrl && (
+                        <Button
+                          className="flex-1"
+                          asChild
+                        >
+                          <a
+                            href={project.demoUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <ExternalLink className="h-4 w-4" />
+                            {project.demoUrl.includes('colab.research.google.com') ? 'View Notebook' : 'Live Demo'}
+                          </a>
+                        </Button>
+                      )}
+                      {!project.githubUrl && !project.demoUrl && (
+                        <div className="flex-1 text-xs text-slate-400 flex items-center justify-center">
+                          Private repository
+                        </div>
+                      )}
                     </div>
-                  )}
-                  <Link href={`/projects/${project.id}`}>
-                    <Button variant="outline" className="w-full">
-                      View Details
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
-                  </Link>
+                  </div>
                 </CardContent>
               </Card>
             );

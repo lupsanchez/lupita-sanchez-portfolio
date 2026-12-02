@@ -64,7 +64,7 @@ export default function Contact() {
           <Card className="bg-slate-50 border border-slate-200">
             <CardContent className="p-8">
               <div className="text-center mb-8">
-                <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-slate-900 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Mail className="text-white h-8 w-8" />
                 </div>
                 <h3 className="text-2xl font-semibold text-slate-800 mb-2">Send Me a Message</h3>
@@ -83,7 +83,7 @@ export default function Contact() {
                     onChange={handleChange}
                     placeholder="Your Name"
                     required
-                    className="border-slate-300 focus:ring-2 focus:ring-primary focus:border-transparent"
+                    className="border-slate-300 focus:ring-2 focus:ring-slate-900 focus:border-transparent"
                   />
                 </div>
                 <div>
@@ -96,7 +96,7 @@ export default function Contact() {
                     onChange={handleChange}
                     placeholder="your.email@example.com"
                     required
-                    className="border-slate-300 focus:ring-2 focus:ring-primary focus:border-transparent"
+                    className="border-slate-300 focus:ring-2 focus:ring-slate-900 focus:border-transparent"
                   />
                 </div>
                 <div>
@@ -109,13 +109,13 @@ export default function Contact() {
                     onChange={handleChange}
                     placeholder="Your message here..."
                     required
-                    className="border-slate-300 focus:ring-2 focus:ring-primary focus:border-transparent"
+                    className="border-slate-300 focus:ring-2 focus:ring-slate-900 focus:border-transparent"
                   />
                 </div>
                 <Button 
                   type="submit" 
                   disabled={contactMutation.isPending}
-                  className="w-full bg-primary text-white hover:bg-blue-700 focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50"
+                  className="w-full"
                 >
                   {contactMutation.isPending ? (
                     <>

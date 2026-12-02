@@ -1,0 +1,72 @@
+[
+  {
+    "title": "TACMO Report Card Generator",
+    "description": "A Google Apps Script automation system built for The Academies Charter Management Organization (TACMO) that generates standards-based report cards for approximately 600 students across multiple school sites using a 1-4 proficiency scale plus E/S/P/N marks across attendance, honor code traits, ELA reading targets, math, science, history, Spanish, and electives. The system creates structured teacher gradebooks tracking trimester data with data validation, ILP goals, and comments, then automatically generates matching English and Spanish PDF report cards via custom menu options into organized class folders. This project has evolved into Student Report Cards, a full-featured web application.",
+    "technologies": ["Google Apps Script", "JavaScript", "Google Sheets", "Google Drive API"],
+    "githubUrl": null,
+    "demoUrl": null,
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "completed"
+  },
+  {
+    "title": "Student Report Cards",
+    "description": "A comprehensive district student information system built with Next.js and Supabase. Features role-based access for system admins, site admins, and teachers. Supports gradebook management, bilingual report card generation (English/Spanish), CSV imports for students and staff, attendance tracking, and customizable grade scales. Includes both PDF and PowerSchool-style HTML report card templates.",
+    "technologies": ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    "githubUrl": "https://github.com/lupsanchez/student-grade-tracker",
+    "demoUrl": "https://studentreportcards.com",
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "in_development"
+  },
+  {
+    "id": 6,
+    "title": "California EV Adoption Analysis",
+    "description": "CST 383 (Introduction to Data Science) team project at CSUMB. We analyzed the California DMV \"Vehicle Fuel Type Count by ZIP Code\" dataset joined with state personal income tax statistics (AGI per return) by ZIP code. Work included data cleaning and feature engineering (vehicle age, EV/hybrid flag, ZIP-level EV share), exploratory analysis with bar charts, trend lines, and heatmaps, statistical testing of urban vs. rural EV adoption, and Random Forest / Gradient Boosting models to predict EV adoption and fuel type. Adding the income data improved one predictive model by about 10%. Findings: Toyota leads total registrations, EV/hybrid share is rising steadily, and adoption is highest in higher-income urban areas.",
+    "summary": "Team data science project analyzing California DMV vehicle registrations by ZIP code to model EV and hybrid adoption across regions and income levels.",
+    "technologies": ["Python", "Pandas", "scikit-learn", "Matplotlib", "Seaborn", "SciPy"],
+    "github_url": null,
+    "demo_url": "https://colab.research.google.com/drive/12_pb78gVPk7B4u6r-8MqKGKEe1ZZ2oBZ",
+    "image_url": null,
+    "featured": false,
+    "status": "completed",
+    "created_at": "2024-05-15T00:00:00Z",
+    "updated_at": "2024-05-15T00:00:00Z",
+    "accent_color": "#64748B"
+  },
+  {
+    "title": "SigArt",
+    "description": "Built a community-driven web application for Final Fantasy XIV art events (\"art parties\"). Designed and implemented a relational database using Supabase (Postgres) with normalized schema and foreign key constraints. Developed event creation, RSVP management, and artwork sharing with data validation, user authentication (Google OAuth, email sign-in), and dynamic updates via a React + Express frontend/backend stack. Integrated Cloudflare R2 for image storage and deployed with Netlify and Render.",
+    "technologies": ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase", "PostgreSQL", "Google OAuth", "Cloudflare R2"],
+    "githubUrl": "https://github.com/orgs/Capstone-SigArt/repositories",
+    "demoUrl": "https://gleaming-sundae-7ffc62.netlify.app/",
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "completed"
+  },
+  {
+    "title": "FrugalFindr",
+    "description": "An application to help users find and track the best deals and prices. Currently in active development.",
+    "technologies": ["React", "TypeScript", "Supabase", "PostgreSQL"],
+    "githubUrl": "https://github.com/lupsanchez/FrugalFindr",
+    "demoUrl": null,
+    "imageUrl": null,
+    "featured": true,
+    "category": "Full-Stack",
+    "status": "in_development"
+  },
+  {
+    "title": "Invoice & Tax Tracker",
+    "description": "A business management tool built for my dad's business to streamline invoice generation and tax tracking. Improves workflow efficiency and financial record-keeping.",
+    "technologies": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
+    "githubUrl": null,
+    "demoUrl": null,
+    "imageUrl": null,
+    "featured": false,
+    "category": "Full-Stack",
+    "status": "in_development"
+  }
+]

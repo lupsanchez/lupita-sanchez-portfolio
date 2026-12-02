@@ -54,7 +54,7 @@ export default function Navigation() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
-            <span className="text-xl font-bold text-primary">Lupita Sanchez</span>
+            <span className="text-xl font-bold text-slate-900">Lupita Sanchez</span>
           </div>
           
           {/* Desktop Navigation */}
@@ -78,7 +78,7 @@ export default function Navigation() {
               variant="ghost"
               size="sm"
               onClick={() => setIsOpen(!isOpen)}
-              className="text-slate-700 hover:text-primary"
+              className="text-slate-700 hover:text-slate-900"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
