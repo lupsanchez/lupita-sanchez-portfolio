@@ -224,7 +224,7 @@ export default function CourseDetail({ courseId }: CourseDetailProps) {
                             <Button size="sm" variant="outline" asChild>
                               <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
                                 <ExternalLink className="h-4 w-4 mr-1" />
-                                Demo
+                                {project.demoUrl.includes('colab.research.google.com') ? 'Notebook' : 'Demo'}
                               </a>
                             </Button>
                           )}
