@@ -226,6 +226,22 @@ export const staticPortfolioProjects: PortfolioProject[] = [
     updatedAt: new Date("2024-12-01")
   },
   {
+    id: 6,
+    title: "California EV Adoption Analysis",
+    accentColor: "#64748B",
+    summary: "Team data science project analyzing California DMV vehicle registrations by ZIP code to model EV and hybrid adoption across regions and income levels.",
+    description: 'CST 383 (Introduction to Data Science) team project at CSUMB. We analyzed the California DMV "Vehicle Fuel Type Count by ZIP Code" dataset joined with state personal income tax statistics (AGI per return) by ZIP code. Work included data cleaning and feature engineering (vehicle age, EV/hybrid flag, ZIP-level EV share), exploratory analysis with bar charts, trend lines, and heatmaps, statistical testing of urban vs. rural EV adoption, and Random Forest / Gradient Boosting models to predict EV adoption and fuel type. Adding the income data improved one predictive model by about 10%. Findings: Toyota leads total registrations, EV/hybrid share is rising steadily, and adoption is highest in higher-income urban areas.',
+    technologies: ["Python", "Pandas", "scikit-learn", "Matplotlib", "Seaborn", "SciPy"],
+    githubUrl: "https://github.com/vosk5271/CST-383-Team-Project",
+    demoUrl: null,
+    imageUrl: null,
+    featured: false,
+    category: "Data Science",
+    status: "completed",
+    createdAt: new Date("2024-05-15"),
+    updatedAt: new Date("2024-05-15")
+  },
+  {
     id: 2,
     title: "SigArt",
     accentColor: "#6B7FA8",
