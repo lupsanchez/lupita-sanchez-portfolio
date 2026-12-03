@@ -28,12 +28,17 @@ class EmailService {
       console.log('📧 Contact form submission (Gmail not configured):');
       console.log(`From: ${formData.name} <${formData.email}>`);
       console.log(`Message: ${formData.message}`);
-      return;
+      throw new Error('Email service is not configured. Please contact the administrator.');
+    }
+
+    const toEmail = process.env.CONTACT_TO_EMAIL || process.env.GMAIL_USER;
+    if (!toEmail) {
+      throw new Error('Email recipient is not configured. Please contact the administrator.');
     }
 
     const mailOptions = {
       from: `"Portfolio Contact" <${process.env.GMAIL_USER}>`,
-      to: 'lupitaaimee@gmail.com',
+      to: toEmail,
       replyTo: formData.email,
       subject: `Portfolio Contact: Message from ${formData.name}`,
       html: `

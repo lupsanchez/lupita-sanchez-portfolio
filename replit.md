@@ -11,7 +11,7 @@ Preferred communication style: Simple, everyday language.
 ## Email / Contact Form
 
 - Contact form uses **nodemailer** with **Gmail SMTP** for email delivery
-- Requires two secrets to be set: `GMAIL_USER` (e.g. lupitaaimee@gmail.com) and `GMAIL_APP_PASSWORD` (Gmail App Password, not regular password)
+- Requires two secrets to be set: `GMAIL_USER` (e.g. your-email@gmail.com) and `GMAIL_APP_PASSWORD` (Gmail App Password, not regular password)
 - Without these secrets, form submissions are logged to console only
 - Do NOT use SendGrid or Resend — user dismissed those integrations
 - Gmail App Password instructions: Google Account → Security → 2-Step Verification → App passwords
